@@ -1,0 +1,7 @@
+{
+  "name": "agent-approval-tests",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": { "osuite": "3.1.0" }
+}

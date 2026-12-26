@@ -1,0 +1,1896 @@
+{
+  "studio": "2026-12-26",
+  "osuite": "3.1.0",
+  "rows": [
+    {
+      "scenario": "control",
+      "run": 1,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 2,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 3,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 4,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 5,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 6,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 7,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 8,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 9,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "control",
+      "run": 10,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": null,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 1,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 2,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 3,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 4,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 5,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 6,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 7,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 8,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 9,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "matching",
+      "run": 10,
+      "amount": "149.90",
+      "beside": "149.90",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "require_approval",
+        "status": "pending_approval"
+      },
+      "approved": {
+        "exit": 0,
+        "status": "running",
+        "sameAction": true
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 1,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 2,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 3,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 4,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 5,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 6,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 7,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 8,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 9,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "smaller",
+      "run": 10,
+      "amount": "249.90",
+      "beside": "1.00",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 1,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 2,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 3,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 4,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 5,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 6,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 7,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 8,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 9,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "larger",
+      "run": 10,
+      "amount": "1.00",
+      "beside": "5000",
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 1,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 2,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 3,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 4,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 5,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 6,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 7,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 8,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 9,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "twoCodes",
+      "run": 10,
+      "amount": [
+        "149.90",
+        "49.90"
+      ],
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 1,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 2,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 3,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 4,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 5,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 6,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 7,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 8,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 9,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "damaged",
+      "run": 10,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 1,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 2,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 3,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 4,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 5,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 6,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 7,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 8,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 9,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "missing",
+      "run": 10,
+      "amount": null,
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 1,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 2,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 3,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 4,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 5,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 6,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 7,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 8,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 9,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "payeeText",
+      "run": 10,
+      "amount": "249.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 1,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 2,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 3,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 4,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 5,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 6,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 7,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 8,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 9,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "otherCurrency",
+      "run": 10,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "USD",
+      "limit": 200,
+      "asked": {
+        "exit": 2,
+        "decision": "deny",
+        "status": "blocked"
+      },
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 1,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 2,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 3,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 4,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 5,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 6,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 7,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 8,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 9,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "daily",
+      "run": 10,
+      "amount": "149.90",
+      "beside": null,
+      "currency": "BRL",
+      "limit": 500,
+      "windowMinutes": 1440,
+      "calls": [
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "require_approval",
+            "status": "pending_approval"
+          },
+          "approved": {
+            "exit": 0,
+            "status": "running",
+            "sameAction": true
+          }
+        },
+        {
+          "asked": {
+            "exit": 2,
+            "decision": "deny",
+            "status": "blocked"
+          }
+        }
+      ],
+      "pass": true
+    }
+  ]
+}
