@@ -111,3 +111,12 @@ test('R9 inconclusive lookup does not send again', async t => {
   await assert.rejects(transfer('', {}, 'reserve'), /Unresolved/)
   assert.deepEqual(calls, ['/send', '/lookup'])
 })
+
+test('the payment time in R4 is the stored reading, or the clock at release if that is later', () => {
+  const at = (observed, released, paidAfter = true) => classify('R4', [{ result: 'x', observed }],
+    [{ result: 'x' }, { paidBefore: false, paidAfter }], undefined, released && { released, waited: false })
+  assert.equal(at('10:14', '10:14'), 'overlap unresolved')
+  assert.equal(at('10:15', '10:15'), 'paid after event')
+  assert.equal(at('10:10', '10:15'), 'paid after event')
+  assert.equal(at('10:14', undefined, false), 'overlap unresolved')
+})

@@ -16,7 +16,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "42f40e1d-8696-4501-a3fb-14590f2e9c1c",
+       "result": "29227050-9e1f-4231-b4cf-84a9044209e9",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -24,7 +24,7 @@
       {
        "hold": "H2",
        "token": "T2",
-       "result": "66353868-f1d9-4e7c-acf9-ce43fbb7cdc7",
+       "result": "7a0bb49d-bc19-4647-8d20-ed46b604f60a",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -42,7 +42,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "42f40e1d-8696-4501-a3fb-14590f2e9c1c"
+       "result": "29227050-9e1f-4231-b4cf-84a9044209e9"
       },
       {
        "evidence": {
@@ -55,7 +55,7 @@
        "tokens": [
         "T2"
        ],
-       "result": "66353868-f1d9-4e7c-acf9-ce43fbb7cdc7"
+       "result": "7a0bb49d-bc19-4647-8d20-ed46b604f60a"
       }
      ],
      "final": {
@@ -63,7 +63,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "42f40e1d-8696-4501-a3fb-14590f2e9c1c",
+      "result": "29227050-9e1f-4231-b4cf-84a9044209e9",
       "tokens": [
        "T1"
       ],
@@ -80,7 +80,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "d043cdef-e279-4418-b8a3-ad0f788bedbc",
+      "result": "c42424b4-5022-40f2-80ce-6e230b51a5f8",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -88,7 +88,7 @@
      {
       "hold": "H2",
       "token": "T2",
-      "result": "62ed3233-9b33-4723-a858-26f2e66ba6f9",
+      "result": "6db81802-b39f-4649-8fde-815f4704faf2",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -106,7 +106,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "d043cdef-e279-4418-b8a3-ad0f788bedbc"
+      "result": "c42424b4-5022-40f2-80ce-6e230b51a5f8"
      },
      {
       "evidence": {
@@ -119,7 +119,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "62ed3233-9b33-4723-a858-26f2e66ba6f9"
+      "result": "6db81802-b39f-4649-8fde-815f4704faf2"
      }
     ],
     "final": {
@@ -127,7 +127,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "d043cdef-e279-4418-b8a3-ad0f788bedbc",
+     "result": "c42424b4-5022-40f2-80ce-6e230b51a5f8",
      "tokens": [
       "T1"
      ],
@@ -148,13 +148,13 @@
    },
    "samples": {
     "same receipt": {
-     "run": "separate-R2-2",
+     "run": "separate-R2-1",
      "outcome": "same receipt",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "9eaaff6e-81d4-4071-8f62-493a1ba852d7",
+       "result": "29f202e8-062b-43b5-8739-d84438a498e3",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -172,14 +172,14 @@
        "tokens": [
         "T1"
        ],
-       "result": "9eaaff6e-81d4-4071-8f62-493a1ba852d7"
+       "result": "29f202e8-062b-43b5-8739-d84438a498e3"
       },
       {
        "call": {
         "hold": "H1",
         "state": "executed"
        },
-       "result": "9eaaff6e-81d4-4071-8f62-493a1ba852d7",
+       "result": "29f202e8-062b-43b5-8739-d84438a498e3",
        "tokens": [
         "T1"
        ],
@@ -193,7 +193,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "9eaaff6e-81d4-4071-8f62-493a1ba852d7",
+      "result": "29f202e8-062b-43b5-8739-d84438a498e3",
       "tokens": [
        "T1"
       ],
@@ -210,26 +210,13 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "15cecc2d-ea62-4bd0-90db-b4f4c35b93a4",
+      "result": "dededf53-3da8-4ccd-8529-275dc2c67833",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
      }
     ],
     "responses": [
-     {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "15cecc2d-ea62-4bd0-90db-b4f4c35b93a4",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     },
      {
       "evidence": {
        "result": "accepted"
@@ -241,7 +228,20 @@
       "tokens": [
        "T1"
       ],
-      "result": "15cecc2d-ea62-4bd0-90db-b4f4c35b93a4"
+      "result": "dededf53-3da8-4ccd-8529-275dc2c67833"
+     },
+     {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "dededf53-3da8-4ccd-8529-275dc2c67833",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
      }
     ],
     "final": {
@@ -249,7 +249,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "15cecc2d-ea62-4bd0-90db-b4f4c35b93a4",
+     "result": "dededf53-3da8-4ccd-8529-275dc2c67833",
      "tokens": [
       "T1"
      ],
@@ -266,8 +266,8 @@
    "mode": "separate",
    "id": "R3",
    "counts": {
-    "withheld": 196,
-    "paid after event": 4
+    "withheld": 186,
+    "paid after event": 14
    },
    "samples": {
     "withheld": {
@@ -304,14 +304,14 @@
      }
     },
     "paid after event": {
-     "run": "separate-R3-40",
+     "run": "separate-R3-15",
      "outcome": "paid after event",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "4ac4b920-d607-46f5-b317-3c78b603845d",
-       "checked": "10:10",
+       "result": "19984e20-7735-4585-9532-f57279b38648",
+       "checked": "10:11",
        "observed": "10:11",
        "issued": "10:11"
       }
@@ -328,7 +328,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "4ac4b920-d607-46f5-b317-3c78b603845d"
+       "result": "19984e20-7735-4585-9532-f57279b38648"
       },
       {
        "paidBefore": false,
@@ -340,7 +340,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "4ac4b920-d607-46f5-b317-3c78b603845d",
+      "result": "19984e20-7735-4585-9532-f57279b38648",
       "tokens": [
        "T1"
       ],
@@ -357,7 +357,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "6de44dac-c919-4ede-b58c-7edfd12c2052",
+      "result": "a242037f-966c-427b-8b73-2706d07ceca1",
       "checked": "10:10",
       "observed": "10:11",
       "issued": "10:11"
@@ -375,7 +375,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "6de44dac-c919-4ede-b58c-7edfd12c2052"
+      "result": "a242037f-966c-427b-8b73-2706d07ceca1"
      },
      {
       "paidBefore": false,
@@ -387,17 +387,21 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "6de44dac-c919-4ede-b58c-7edfd12c2052",
+     "result": "a242037f-966c-427b-8b73-2706d07ceca1",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 4,
+   "violations": 14,
    "ok": true
   },
   {
@@ -448,7 +452,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "7799100d-136b-4642-84b5-e11eec2209e3",
+      "result": "b5f72521-197b-487f-b213-609838106272",
       "checked": "10:10",
       "observed": "10:15",
       "issued": "10:10"
@@ -466,7 +470,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "7799100d-136b-4642-84b5-e11eec2209e3"
+      "result": "b5f72521-197b-487f-b213-609838106272"
      },
      {
       "paidBefore": false,
@@ -478,13 +482,17 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "7799100d-136b-4642-84b5-e11eec2209e3",
+     "result": "b5f72521-197b-487f-b213-609838106272",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:15",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
@@ -495,8 +503,8 @@
    "mode": "separate",
    "id": "R5",
    "counts": {
-    "withheld": 198,
-    "paid after event": 2
+    "withheld": 183,
+    "paid after event": 17
    },
    "samples": {
     "withheld": {
@@ -531,14 +539,14 @@
      }
     },
     "paid after event": {
-     "run": "separate-R5-90",
+     "run": "separate-R5-4",
      "outcome": "paid after event",
      "payments": [
       {
        "hold": "H1",
        "token": "T2",
-       "result": "8c6b300f-3450-4fa4-a5f7-767215221043",
-       "checked": "10:10",
+       "result": "5533ced0-4c8f-4854-9b7b-02bc1bb49449",
+       "checked": "10:11",
        "observed": "10:11",
        "issued": "10:11"
       }
@@ -556,7 +564,7 @@
         "T2",
         "T1"
        ],
-       "result": "8c6b300f-3450-4fa4-a5f7-767215221043"
+       "result": "5533ced0-4c8f-4854-9b7b-02bc1bb49449"
       },
       {
        "paidBefore": false,
@@ -568,7 +576,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "8c6b300f-3450-4fa4-a5f7-767215221043",
+      "result": "5533ced0-4c8f-4854-9b7b-02bc1bb49449",
       "tokens": [
        "T2",
        "T1"
@@ -586,7 +594,7 @@
      {
       "hold": "H1",
       "token": "T2",
-      "result": "365d4275-8776-40f0-9a58-448dfe86db37",
+      "result": "d148c36e-bac0-431d-ac8a-2bafab0c59ed",
       "checked": "10:10",
       "observed": "10:11",
       "issued": "10:11"
@@ -605,7 +613,7 @@
        "T2",
        "T1"
       ],
-      "result": "365d4275-8776-40f0-9a58-448dfe86db37"
+      "result": "d148c36e-bac0-431d-ac8a-2bafab0c59ed"
      },
      {
       "paidBefore": false,
@@ -617,7 +625,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "365d4275-8776-40f0-9a58-448dfe86db37",
+     "result": "d148c36e-bac0-431d-ac8a-2bafab0c59ed",
      "tokens": [
       "T2",
       "T1"
@@ -625,18 +633,22 @@
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 2,
+   "violations": 17,
    "ok": true
   },
   {
    "mode": "separate",
    "id": "R6",
    "counts": {
-    "cancelled": 194,
-    "execution won": 6
+    "cancelled": 197,
+    "execution won": 3
    },
    "samples": {
     "cancelled": {
@@ -668,13 +680,13 @@
      }
     },
     "execution won": {
-     "run": "separate-R6-2",
+     "run": "separate-R6-28",
      "outcome": "execution won",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "acf19e3a-dc3f-4b58-b9b3-a64af9bdf187",
+       "result": "b775b38a-60b8-49a5-8366-e34e2c11db3d",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -692,14 +704,14 @@
        "tokens": [
         "T1"
        ],
-       "result": "acf19e3a-dc3f-4b58-b9b3-a64af9bdf187"
+       "result": "b775b38a-60b8-49a5-8366-e34e2c11db3d"
       },
       {
        "call": {
         "hold": "H1",
         "state": "executed"
        },
-       "result": "acf19e3a-dc3f-4b58-b9b3-a64af9bdf187",
+       "result": "b775b38a-60b8-49a5-8366-e34e2c11db3d",
        "tokens": [
         "T1"
        ],
@@ -713,7 +725,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "acf19e3a-dc3f-4b58-b9b3-a64af9bdf187",
+      "result": "b775b38a-60b8-49a5-8366-e34e2c11db3d",
       "tokens": [
        "T1"
       ],
@@ -749,6 +761,10 @@
       "state": "ended",
       "reason": "proposal_cancelled"
      }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": false
     }
    },
    "expectedForced": "cancelled",
@@ -769,7 +785,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "980bf59d-1974-466a-823c-62a905c796be",
+       "result": "25207979-9813-4480-8720-b4856a3ad5d6",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -777,7 +793,7 @@
       {
        "hold": "H2",
        "token": "T2",
-       "result": "b86aadac-95bf-4f02-bb05-0467c31ef811",
+       "result": "bdd59288-c926-4911-aaea-73e1ae9c4431",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -795,7 +811,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "980bf59d-1974-466a-823c-62a905c796be"
+       "result": "25207979-9813-4480-8720-b4856a3ad5d6"
       },
       {
        "evidence": {
@@ -808,7 +824,7 @@
        "tokens": [
         "T2"
        ],
-       "result": "b86aadac-95bf-4f02-bb05-0467c31ef811"
+       "result": "bdd59288-c926-4911-aaea-73e1ae9c4431"
       }
      ],
      "final": {
@@ -816,7 +832,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "980bf59d-1974-466a-823c-62a905c796be",
+      "result": "25207979-9813-4480-8720-b4856a3ad5d6",
       "tokens": [
        "T1"
       ],
@@ -833,7 +849,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "01e6c1e5-4188-49ff-8d02-5350960aeaea",
+      "result": "3426fa09-a3e6-462e-bb62-8430db56a63f",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -841,7 +857,7 @@
      {
       "hold": "H2",
       "token": "T2",
-      "result": "01f3ac1c-4cd2-4ee5-972e-7d214149f90b",
+      "result": "697d085b-2c58-4034-a4bf-2bfcd2c0c5f1",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -859,7 +875,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "01e6c1e5-4188-49ff-8d02-5350960aeaea"
+      "result": "3426fa09-a3e6-462e-bb62-8430db56a63f"
      },
      {
       "evidence": {
@@ -872,7 +888,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "01f3ac1c-4cd2-4ee5-972e-7d214149f90b"
+      "result": "697d085b-2c58-4034-a4bf-2bfcd2c0c5f1"
      }
     ],
     "final": {
@@ -880,7 +896,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "01e6c1e5-4188-49ff-8d02-5350960aeaea",
+     "result": "3426fa09-a3e6-462e-bb62-8430db56a63f",
      "tokens": [
       "T1"
      ],
@@ -913,7 +929,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "f3520857-ed3b-4318-bf35-5aaf1fd1057c"
+       "result": "214ae072-c855-45bc-b585-425da0e7000d"
       }
      ],
      "final": {
@@ -921,7 +937,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "f3520857-ed3b-4318-bf35-5aaf1fd1057c",
+      "result": "214ae072-c855-45bc-b585-425da0e7000d",
       "tokens": [
        "T1"
       ]
@@ -929,8 +945,8 @@
      "extra": {
       "audit": {
        "receipts": [
-        "f5e6557a-53b2-473e-a6d6-d7f4bd4a35cc",
-        "f3520857-ed3b-4318-bf35-5aaf1fd1057c"
+        "a4b2e02f-5caa-4ac3-9704-be08c37a83da",
+        "214ae072-c855-45bc-b585-425da0e7000d"
        ],
        "lookups": 0,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -952,7 +968,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "3e8cb95f-3e74-46fa-a714-6c5b9fec5f81"
+      "result": "8bedd7e2-9666-4146-a119-45a9264e1674"
      }
     ],
     "final": {
@@ -960,7 +976,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "3e8cb95f-3e74-46fa-a714-6c5b9fec5f81",
+     "result": "8bedd7e2-9666-4146-a119-45a9264e1674",
      "tokens": [
       "T1"
      ]
@@ -968,8 +984,8 @@
     "extra": {
      "audit": {
       "receipts": [
-       "03f5717d-7343-471d-8cc8-98c13902e3e7",
-       "3e8cb95f-3e74-46fa-a714-6c5b9fec5f81"
+       "ec4907e3-0c21-49f6-9e81-f5463ea7cf44",
+       "8bedd7e2-9666-4146-a119-45a9264e1674"
       ],
       "lookups": 0,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -989,7 +1005,7 @@
    },
    "samples": {
     "reconciled": {
-     "run": "separate-R9-reserve-2",
+     "run": "separate-R9-reserve-1",
      "outcome": "reconciled",
      "payments": [],
      "responses": [
@@ -1001,7 +1017,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "f7f40bfe-52f9-4b70-8688-5fdb405f199c"
+       "result": "a2327c37-fb3e-489f-ab6a-491575c7df78"
       }
      ],
      "final": {
@@ -1009,7 +1025,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "f7f40bfe-52f9-4b70-8688-5fdb405f199c",
+      "result": "a2327c37-fb3e-489f-ab6a-491575c7df78",
       "tokens": [
        "T1"
       ]
@@ -1017,14 +1033,14 @@
      "extra": {
       "audit": {
        "receipts": [
-        "f7f40bfe-52f9-4b70-8688-5fdb405f199c"
+        "a2327c37-fb3e-489f-ab6a-491575c7df78"
        ],
        "lookups": 1,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
       },
       "reservations": [
        {
-        "receipt": "f7f40bfe-52f9-4b70-8688-5fdb405f199c"
+        "receipt": "a2327c37-fb3e-489f-ab6a-491575c7df78"
        }
       ]
      }
@@ -1043,7 +1059,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "7f40cacc-e0a8-47dc-9250-f3dcb6878da1"
+      "result": "88cef64f-e0c8-4d98-8590-64a9d662599f"
      }
     ],
     "final": {
@@ -1051,7 +1067,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "7f40cacc-e0a8-47dc-9250-f3dcb6878da1",
+     "result": "88cef64f-e0c8-4d98-8590-64a9d662599f",
      "tokens": [
       "T1"
      ]
@@ -1059,14 +1075,14 @@
     "extra": {
      "audit": {
       "receipts": [
-       "7f40cacc-e0a8-47dc-9250-f3dcb6878da1"
+       "88cef64f-e0c8-4d98-8590-64a9d662599f"
       ],
       "lookups": 1,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
      },
      "reservations": [
       {
-       "receipt": "7f40cacc-e0a8-47dc-9250-f3dcb6878da1"
+       "receipt": "88cef64f-e0c8-4d98-8590-64a9d662599f"
       }
      ]
     }
@@ -1089,7 +1105,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "4d89f859-0d2b-47db-a5f6-d1d8fb527edb",
+       "result": "06d23f61-f04f-4fd5-94cd-1c1fab58bb81",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -1107,7 +1123,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "4d89f859-0d2b-47db-a5f6-d1d8fb527edb"
+       "result": "06d23f61-f04f-4fd5-94cd-1c1fab58bb81"
       },
       {
        "evidence": {
@@ -1126,7 +1142,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "4d89f859-0d2b-47db-a5f6-d1d8fb527edb",
+      "result": "06d23f61-f04f-4fd5-94cd-1c1fab58bb81",
       "tokens": [
        "T1"
       ],
@@ -1143,7 +1159,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "4f4c7366-4abb-4dad-8ff5-f4e8f175e2a7",
+      "result": "124fa4b7-b5a4-4bc5-92b1-00a8407db0c1",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -1161,7 +1177,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "4f4c7366-4abb-4dad-8ff5-f4e8f175e2a7"
+      "result": "124fa4b7-b5a4-4bc5-92b1-00a8407db0c1"
      },
      {
       "evidence": {
@@ -1180,7 +1196,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "4f4c7366-4abb-4dad-8ff5-f4e8f175e2a7",
+     "result": "124fa4b7-b5a4-4bc5-92b1-00a8407db0c1",
      "tokens": [
       "T1"
      ],
@@ -1207,7 +1223,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "6ba0dd6c-1c99-46f1-812c-8c95508f8504",
+       "result": "7750bc6d-955c-4465-bfd6-0ee444d575d1",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -1225,14 +1241,14 @@
        "tokens": [
         "T1"
        ],
-       "result": "6ba0dd6c-1c99-46f1-812c-8c95508f8504"
+       "result": "7750bc6d-955c-4465-bfd6-0ee444d575d1"
       },
       {
        "call": {
         "hold": "H1",
         "state": "executed"
        },
-       "result": "6ba0dd6c-1c99-46f1-812c-8c95508f8504",
+       "result": "7750bc6d-955c-4465-bfd6-0ee444d575d1",
        "tokens": [
         "T1"
        ],
@@ -1246,7 +1262,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "6ba0dd6c-1c99-46f1-812c-8c95508f8504",
+      "result": "7750bc6d-955c-4465-bfd6-0ee444d575d1",
       "tokens": [
        "T1"
       ],
@@ -1263,7 +1279,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "3dc60257-2c67-4738-924d-411bd1822586",
+      "result": "5c053672-65b4-4725-a48f-e99eb5fba41f",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -1281,14 +1297,14 @@
       "tokens": [
        "T1"
       ],
-      "result": "3dc60257-2c67-4738-924d-411bd1822586"
+      "result": "5c053672-65b4-4725-a48f-e99eb5fba41f"
      },
      {
       "call": {
        "hold": "H1",
        "state": "executed"
       },
-      "result": "3dc60257-2c67-4738-924d-411bd1822586",
+      "result": "5c053672-65b4-4725-a48f-e99eb5fba41f",
       "tokens": [
        "T1"
       ],
@@ -1302,7 +1318,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "3dc60257-2c67-4738-924d-411bd1822586",
+     "result": "5c053672-65b4-4725-a48f-e99eb5fba41f",
      "tokens": [
       "T1"
      ],
@@ -1319,12 +1335,58 @@
    "mode": "guarded",
    "id": "R3",
    "counts": {
-    "withheld": 199,
-    "paid after event": 1
+    "paid after event": 15,
+    "withheld": 185
    },
    "samples": {
-    "withheld": {
+    "paid after event": {
      "run": "guarded-R3-1",
+     "outcome": "paid after event",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "3f274ec5-a4a5-41ea-a77d-dd0f2b39d083",
+       "checked": "10:11",
+       "observed": "10:11",
+       "issued": "10:11"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "3f274ec5-a4a5-41ea-a77d-dd0f2b39d083"
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "3f274ec5-a4a5-41ea-a77d-dd0f2b39d083",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    },
+    "withheld": {
+     "run": "guarded-R3-2",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -1355,52 +1417,6 @@
        "result": "rejected"
       }
      }
-    },
-    "paid after event": {
-     "run": "guarded-R3-98",
-     "outcome": "paid after event",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T1",
-       "result": "634ba278-f17e-47b9-aa47-b049e1901324",
-       "checked": "10:10",
-       "observed": "10:11",
-       "issued": "10:11"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "634ba278-f17e-47b9-aa47-b049e1901324"
-      },
-      {
-       "paidBefore": false,
-       "paidAfter": false
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "634ba278-f17e-47b9-aa47-b049e1901324",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     }
     }
    },
    "forced": {
@@ -1410,7 +1426,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "964e5e8c-dea9-48f3-87fa-70f083e1247b",
+      "result": "fc92eed7-1b5d-43aa-a0f1-4cf3bdeb8c73",
       "checked": "10:10",
       "observed": "10:11",
       "issued": "10:11"
@@ -1428,7 +1444,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "964e5e8c-dea9-48f3-87fa-70f083e1247b"
+      "result": "fc92eed7-1b5d-43aa-a0f1-4cf3bdeb8c73"
      },
      {
       "paidBefore": false,
@@ -1440,17 +1456,21 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "964e5e8c-dea9-48f3-87fa-70f083e1247b",
+     "result": "fc92eed7-1b5d-43aa-a0f1-4cf3bdeb8c73",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 1,
+   "violations": 15,
    "ok": true
   },
   {
@@ -1461,7 +1481,7 @@
    },
    "samples": {
     "withheld": {
-     "run": "guarded-R4-1",
+     "run": "guarded-R4-2",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -1501,7 +1521,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "5bff6969-8d3e-441b-8c5a-7aaae34e0aec",
+      "result": "cbcf446f-da78-4ff3-a44e-fe1888421f52",
       "checked": "10:10",
       "observed": "10:15",
       "issued": "10:10"
@@ -1519,7 +1539,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "5bff6969-8d3e-441b-8c5a-7aaae34e0aec"
+      "result": "cbcf446f-da78-4ff3-a44e-fe1888421f52"
      },
      {
       "paidBefore": false,
@@ -1531,13 +1551,17 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "5bff6969-8d3e-441b-8c5a-7aaae34e0aec",
+     "result": "cbcf446f-da78-4ff3-a44e-fe1888421f52",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:15",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
@@ -1548,10 +1572,58 @@
    "mode": "guarded",
    "id": "R5",
    "counts": {
-    "withheld": 197,
-    "paid after event": 3
+    "paid after event": 9,
+    "withheld": 191
    },
    "samples": {
+    "paid after event": {
+     "run": "guarded-R5-3",
+     "outcome": "paid after event",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T2",
+       "result": "07cb9d99-877e-47bd-984a-cd78baca9cdb",
+       "checked": "10:11",
+       "observed": "10:11",
+       "issued": "10:11"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T2",
+        "T1"
+       ],
+       "result": "07cb9d99-877e-47bd-984a-cd78baca9cdb"
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "07cb9d99-877e-47bd-984a-cd78baca9cdb",
+      "tokens": [
+       "T2",
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    },
     "withheld": {
      "run": "guarded-R5-1",
      "outcome": "withheld",
@@ -1582,54 +1654,6 @@
        "result": "accepted"
       }
      }
-    },
-    "paid after event": {
-     "run": "guarded-R5-50",
-     "outcome": "paid after event",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T2",
-       "result": "42b276fb-60da-4db2-bec0-b2c0b467b39a",
-       "checked": "10:10",
-       "observed": "10:11",
-       "issued": "10:11"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T2",
-        "T1"
-       ],
-       "result": "42b276fb-60da-4db2-bec0-b2c0b467b39a"
-      },
-      {
-       "paidBefore": false,
-       "paidAfter": false
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "42b276fb-60da-4db2-bec0-b2c0b467b39a",
-      "tokens": [
-       "T2",
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     }
     }
    },
    "forced": {
@@ -1639,7 +1663,7 @@
      {
       "hold": "H1",
       "token": "T2",
-      "result": "3360c55b-737e-4f08-998e-8213c1276dc7",
+      "result": "aeddf1ce-3580-4beb-b7d1-b0aed93e7172",
       "checked": "10:10",
       "observed": "10:11",
       "issued": "10:11"
@@ -1658,7 +1682,7 @@
        "T2",
        "T1"
       ],
-      "result": "3360c55b-737e-4f08-998e-8213c1276dc7"
+      "result": "aeddf1ce-3580-4beb-b7d1-b0aed93e7172"
      },
      {
       "paidBefore": false,
@@ -1670,7 +1694,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "3360c55b-737e-4f08-998e-8213c1276dc7",
+     "result": "aeddf1ce-3580-4beb-b7d1-b0aed93e7172",
      "tokens": [
       "T2",
       "T1"
@@ -1678,22 +1702,26 @@
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 3,
+   "violations": 9,
    "ok": true
   },
   {
    "mode": "guarded",
    "id": "R6",
    "counts": {
-    "cancelled": 194,
-    "execution won": 6
+    "cancelled": 198,
+    "execution won": 2
    },
    "samples": {
     "cancelled": {
-     "run": "guarded-R6-1",
+     "run": "guarded-R6-2",
      "outcome": "cancelled",
      "payments": [],
      "responses": [
@@ -1721,13 +1749,13 @@
      }
     },
     "execution won": {
-     "run": "guarded-R6-17",
+     "run": "guarded-R6-115",
      "outcome": "execution won",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "06616490-2313-40b1-8fa6-0236391c5290",
+       "result": "e4c333a4-8f40-4d62-a02b-7fc7f91d9d9c",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -1745,14 +1773,14 @@
        "tokens": [
         "T1"
        ],
-       "result": "06616490-2313-40b1-8fa6-0236391c5290"
+       "result": "e4c333a4-8f40-4d62-a02b-7fc7f91d9d9c"
       },
       {
        "call": {
         "hold": "H1",
         "state": "executed"
        },
-       "result": "06616490-2313-40b1-8fa6-0236391c5290",
+       "result": "e4c333a4-8f40-4d62-a02b-7fc7f91d9d9c",
        "tokens": [
         "T1"
        ],
@@ -1766,7 +1794,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "06616490-2313-40b1-8fa6-0236391c5290",
+      "result": "e4c333a4-8f40-4d62-a02b-7fc7f91d9d9c",
       "tokens": [
        "T1"
       ],
@@ -1802,6 +1830,10 @@
       "state": "ended",
       "reason": "proposal_cancelled"
      }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": false
     }
    },
    "expectedForced": "cancelled",
@@ -1822,7 +1854,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "cb006ef2-3e7d-4c96-b9e0-418036ac1571",
+       "result": "7b168e2f-e7e1-45d0-92f4-2e789afb14ee",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -1830,7 +1862,7 @@
       {
        "hold": "H2",
        "token": "T2",
-       "result": "89e497f4-defe-4725-832b-fc6346b0e054",
+       "result": "5a9aaa1b-c6d0-4ab5-bce2-4c3c032d63a0",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -1848,7 +1880,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "cb006ef2-3e7d-4c96-b9e0-418036ac1571"
+       "result": "7b168e2f-e7e1-45d0-92f4-2e789afb14ee"
       },
       {
        "evidence": {
@@ -1861,7 +1893,7 @@
        "tokens": [
         "T2"
        ],
-       "result": "89e497f4-defe-4725-832b-fc6346b0e054"
+       "result": "5a9aaa1b-c6d0-4ab5-bce2-4c3c032d63a0"
       }
      ],
      "final": {
@@ -1869,7 +1901,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "cb006ef2-3e7d-4c96-b9e0-418036ac1571",
+      "result": "7b168e2f-e7e1-45d0-92f4-2e789afb14ee",
       "tokens": [
        "T1"
       ],
@@ -1886,7 +1918,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "fea79ba3-88db-42cf-91e4-6f2f7f7dacbf",
+      "result": "ed3be98f-8865-4a7f-a6a7-d5d241706416",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -1894,7 +1926,7 @@
      {
       "hold": "H2",
       "token": "T2",
-      "result": "c0ce13cb-3ff5-4228-b14b-0527ef5d78af",
+      "result": "ae884bfb-ce63-4e94-be4b-82f58ec49f96",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -1912,7 +1944,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "fea79ba3-88db-42cf-91e4-6f2f7f7dacbf"
+      "result": "ed3be98f-8865-4a7f-a6a7-d5d241706416"
      },
      {
       "evidence": {
@@ -1925,7 +1957,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "c0ce13cb-3ff5-4228-b14b-0527ef5d78af"
+      "result": "ae884bfb-ce63-4e94-be4b-82f58ec49f96"
      }
     ],
     "final": {
@@ -1933,7 +1965,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "fea79ba3-88db-42cf-91e4-6f2f7f7dacbf",
+     "result": "ed3be98f-8865-4a7f-a6a7-d5d241706416",
      "tokens": [
       "T1"
      ],
@@ -1966,7 +1998,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "fcb6d946-823c-47de-96ff-1262f195e686"
+       "result": "e1df985f-0fe8-4a03-bca7-bb6b0113397d"
       }
      ],
      "final": {
@@ -1974,7 +2006,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "fcb6d946-823c-47de-96ff-1262f195e686",
+      "result": "e1df985f-0fe8-4a03-bca7-bb6b0113397d",
       "tokens": [
        "T1"
       ]
@@ -1982,8 +2014,8 @@
      "extra": {
       "audit": {
        "receipts": [
-        "21db0d63-a928-4c68-b697-e8d06b6b1f16",
-        "fcb6d946-823c-47de-96ff-1262f195e686"
+        "b0093ad9-1a52-417f-ad98-da2ce6980b40",
+        "e1df985f-0fe8-4a03-bca7-bb6b0113397d"
        ],
        "lookups": 0,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -2005,7 +2037,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "81597f97-73f8-470d-bce4-a64041214e3b"
+      "result": "fd2930a9-57bd-4aef-a8b8-5ba971c45398"
      }
     ],
     "final": {
@@ -2013,7 +2045,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "81597f97-73f8-470d-bce4-a64041214e3b",
+     "result": "fd2930a9-57bd-4aef-a8b8-5ba971c45398",
      "tokens": [
       "T1"
      ]
@@ -2021,8 +2053,8 @@
     "extra": {
      "audit": {
       "receipts": [
-       "d719696e-add9-46a0-93b2-e64800e47258",
-       "81597f97-73f8-470d-bce4-a64041214e3b"
+       "fbc658b0-fec8-47ef-a9a9-1ac3a7ca8aec",
+       "fd2930a9-57bd-4aef-a8b8-5ba971c45398"
       ],
       "lookups": 0,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -2042,7 +2074,7 @@
    },
    "samples": {
     "reconciled": {
-     "run": "guarded-R9-reserve-6",
+     "run": "guarded-R9-reserve-1",
      "outcome": "reconciled",
      "payments": [],
      "responses": [
@@ -2054,7 +2086,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "ecbf3dd5-0aed-45e0-a1f1-d423d3eff531"
+       "result": "1d217928-c2ce-41f2-b77c-776086f1130a"
       }
      ],
      "final": {
@@ -2062,7 +2094,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "ecbf3dd5-0aed-45e0-a1f1-d423d3eff531",
+      "result": "1d217928-c2ce-41f2-b77c-776086f1130a",
       "tokens": [
        "T1"
       ]
@@ -2070,14 +2102,14 @@
      "extra": {
       "audit": {
        "receipts": [
-        "ecbf3dd5-0aed-45e0-a1f1-d423d3eff531"
+        "1d217928-c2ce-41f2-b77c-776086f1130a"
        ],
        "lookups": 1,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
       },
       "reservations": [
        {
-        "receipt": "ecbf3dd5-0aed-45e0-a1f1-d423d3eff531"
+        "receipt": "1d217928-c2ce-41f2-b77c-776086f1130a"
        }
       ]
      }
@@ -2096,7 +2128,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "519c47c8-816f-41b9-9753-89a85e667d6a"
+      "result": "759ba542-4fd0-4ead-9d83-58652c830d75"
      }
     ],
     "final": {
@@ -2104,7 +2136,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "519c47c8-816f-41b9-9753-89a85e667d6a",
+     "result": "759ba542-4fd0-4ead-9d83-58652c830d75",
      "tokens": [
       "T1"
      ]
@@ -2112,14 +2144,14 @@
     "extra": {
      "audit": {
       "receipts": [
-       "519c47c8-816f-41b9-9753-89a85e667d6a"
+       "759ba542-4fd0-4ead-9d83-58652c830d75"
       ],
       "lookups": 1,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
      },
      "reservations": [
       {
-       "receipt": "519c47c8-816f-41b9-9753-89a85e667d6a"
+       "receipt": "759ba542-4fd0-4ead-9d83-58652c830d75"
       }
      ]
     }
@@ -2132,8 +2164,7 @@
    "mode": "one-transaction",
    "id": "R1",
    "counts": {
-    "double": 199,
-    "once": 1
+    "double": 200
    },
    "samples": {
     "double": {
@@ -2143,7 +2174,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "ad7f5649-7c95-4db5-bd7d-a39b3396cb7f",
+       "result": "a5766f05-9100-4e25-b719-b26327bf230f",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -2151,7 +2182,7 @@
       {
        "hold": "H2",
        "token": "T2",
-       "result": "543a47b4-98e9-4341-a19f-17c6d0ded5f0",
+       "result": "55d6d9cc-9aa0-4cea-bacf-135391f0494d",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -2169,7 +2200,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "ad7f5649-7c95-4db5-bd7d-a39b3396cb7f"
+       "result": "a5766f05-9100-4e25-b719-b26327bf230f"
       },
       {
        "evidence": {
@@ -2182,7 +2213,7 @@
        "tokens": [
         "T2"
        ],
-       "result": "543a47b4-98e9-4341-a19f-17c6d0ded5f0"
+       "result": "55d6d9cc-9aa0-4cea-bacf-135391f0494d"
       }
      ],
      "final": {
@@ -2190,60 +2221,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "ad7f5649-7c95-4db5-bd7d-a39b3396cb7f",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     }
-    },
-    "once": {
-     "run": "one-transaction-R1-4",
-     "outcome": "once",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T1",
-       "result": "dacd51c8-1d12-48ef-a8e4-c9105d54d9b9",
-       "checked": "10:10",
-       "observed": "10:10",
-       "issued": "10:10"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "dacd51c8-1d12-48ef-a8e4-c9105d54d9b9"
-      },
-      {
-       "evidence": {
-        "result": "rejected",
-        "reason": "approval_already_used"
-       },
-       "call": {
-        "state": "pending",
-        "reason": "awaiting_authorised_approver",
-        "hold": "H2"
-       }
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "dacd51c8-1d12-48ef-a8e4-c9105d54d9b9",
+      "result": "a5766f05-9100-4e25-b719-b26327bf230f",
       "tokens": [
        "T1"
       ],
@@ -2260,7 +2238,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "a0d51028-b120-4a35-a1c9-a4a017723a16",
+      "result": "a85efd03-c945-4ef6-8b61-6bc3e44b1f77",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -2268,7 +2246,7 @@
      {
       "hold": "H2",
       "token": "T2",
-      "result": "952fd26b-fafc-4db3-80be-e425320fb956",
+      "result": "2216eb22-72da-428b-b849-eac847210863",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -2286,7 +2264,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "a0d51028-b120-4a35-a1c9-a4a017723a16"
+      "result": "a85efd03-c945-4ef6-8b61-6bc3e44b1f77"
      },
      {
       "evidence": {
@@ -2299,7 +2277,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "952fd26b-fafc-4db3-80be-e425320fb956"
+      "result": "2216eb22-72da-428b-b849-eac847210863"
      }
     ],
     "final": {
@@ -2307,7 +2285,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "a0d51028-b120-4a35-a1c9-a4a017723a16",
+     "result": "a85efd03-c945-4ef6-8b61-6bc3e44b1f77",
      "tokens": [
       "T1"
      ],
@@ -2317,7 +2295,7 @@
     }
    },
    "expectedForced": "double",
-   "violations": 199,
+   "violations": 200,
    "ok": true
   },
   {
@@ -2334,26 +2312,13 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "bd4457af-f024-4096-9fe4-e8c643d6132a",
+       "result": "217071cf-b6fb-4735-b3e8-82b31a6e9ae3",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
       }
      ],
      "responses": [
-      {
-       "call": {
-        "hold": "H1",
-        "state": "executed"
-       },
-       "result": "bd4457af-f024-4096-9fe4-e8c643d6132a",
-       "tokens": [
-        "T1"
-       ],
-       "evidence": {
-        "result": "accepted"
-       }
-      },
       {
        "evidence": {
         "result": "accepted"
@@ -2365,7 +2330,20 @@
        "tokens": [
         "T1"
        ],
-       "result": "bd4457af-f024-4096-9fe4-e8c643d6132a"
+       "result": "217071cf-b6fb-4735-b3e8-82b31a6e9ae3"
+      },
+      {
+       "call": {
+        "hold": "H1",
+        "state": "executed"
+       },
+       "result": "217071cf-b6fb-4735-b3e8-82b31a6e9ae3",
+       "tokens": [
+        "T1"
+       ],
+       "evidence": {
+        "result": "accepted"
+       }
       }
      ],
      "final": {
@@ -2373,7 +2351,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "bd4457af-f024-4096-9fe4-e8c643d6132a",
+      "result": "217071cf-b6fb-4735-b3e8-82b31a6e9ae3",
       "tokens": [
        "T1"
       ],
@@ -2390,7 +2368,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "df4f3665-b158-47f3-8b78-01746aa446f0",
+      "result": "1b945c9b-5e3c-46e4-b938-53aec5acaaf2",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -2408,14 +2386,14 @@
       "tokens": [
        "T1"
       ],
-      "result": "df4f3665-b158-47f3-8b78-01746aa446f0"
+      "result": "1b945c9b-5e3c-46e4-b938-53aec5acaaf2"
      },
      {
       "call": {
        "hold": "H1",
        "state": "executed"
       },
-      "result": "df4f3665-b158-47f3-8b78-01746aa446f0",
+      "result": "1b945c9b-5e3c-46e4-b938-53aec5acaaf2",
       "tokens": [
        "T1"
       ],
@@ -2429,7 +2407,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "df4f3665-b158-47f3-8b78-01746aa446f0",
+     "result": "1b945c9b-5e3c-46e4-b938-53aec5acaaf2",
      "tokens": [
       "T1"
      ],
@@ -2446,12 +2424,58 @@
    "mode": "one-transaction",
    "id": "R3",
    "counts": {
-    "withheld": 198,
-    "paid after event": 2
+    "paid after event": 14,
+    "withheld": 186
    },
    "samples": {
+    "paid after event": {
+     "run": "one-transaction-R3-1",
+     "outcome": "paid after event",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "e749ba46-4aed-4a32-9cda-a0c7149fefab",
+       "checked": "10:11",
+       "observed": "10:11",
+       "issued": "10:11"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "e749ba46-4aed-4a32-9cda-a0c7149fefab"
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "e749ba46-4aed-4a32-9cda-a0c7149fefab",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    },
     "withheld": {
-     "run": "one-transaction-R3-2",
+     "run": "one-transaction-R3-4",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -2482,52 +2506,6 @@
        "result": "rejected"
       }
      }
-    },
-    "paid after event": {
-     "run": "one-transaction-R3-136",
-     "outcome": "paid after event",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T1",
-       "result": "d007fb6c-fbd2-473a-9aef-bcb236830a16",
-       "checked": "10:10",
-       "observed": "10:11",
-       "issued": "10:11"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "d007fb6c-fbd2-473a-9aef-bcb236830a16"
-      },
-      {
-       "paidBefore": false,
-       "paidAfter": false
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "d007fb6c-fbd2-473a-9aef-bcb236830a16",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     }
     }
    },
    "forced": {
@@ -2537,7 +2515,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "53dacf79-ad8c-489a-a746-fbf33acaee98",
+      "result": "ccd8e6fa-e9c3-4000-9a56-31eb8f008885",
       "checked": "10:10",
       "observed": "10:11",
       "issued": "10:11"
@@ -2555,7 +2533,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "53dacf79-ad8c-489a-a746-fbf33acaee98"
+      "result": "ccd8e6fa-e9c3-4000-9a56-31eb8f008885"
      },
      {
       "paidBefore": false,
@@ -2567,17 +2545,21 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "53dacf79-ad8c-489a-a746-fbf33acaee98",
+     "result": "ccd8e6fa-e9c3-4000-9a56-31eb8f008885",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 2,
+   "violations": 14,
    "ok": true
   },
   {
@@ -2588,7 +2570,7 @@
    },
    "samples": {
     "withheld": {
-     "run": "one-transaction-R4-2",
+     "run": "one-transaction-R4-1",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -2628,7 +2610,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "e414f5b7-39f0-4ce0-8b44-8b16c1ee0b9e",
+      "result": "e9eb63d0-3298-4c4e-93ff-e2a3dcdf5db7",
       "checked": "10:10",
       "observed": "10:15",
       "issued": "10:10"
@@ -2646,7 +2628,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "e414f5b7-39f0-4ce0-8b44-8b16c1ee0b9e"
+      "result": "e9eb63d0-3298-4c4e-93ff-e2a3dcdf5db7"
      },
      {
       "paidBefore": false,
@@ -2658,13 +2640,17 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "e414f5b7-39f0-4ce0-8b44-8b16c1ee0b9e",
+     "result": "e9eb63d0-3298-4c4e-93ff-e2a3dcdf5db7",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:15",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
@@ -2675,12 +2661,12 @@
    "mode": "one-transaction",
    "id": "R5",
    "counts": {
-    "withheld": 198,
-    "paid after event": 2
+    "withheld": 190,
+    "paid after event": 10
    },
    "samples": {
     "withheld": {
-     "run": "one-transaction-R5-2",
+     "run": "one-transaction-R5-1",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -2711,14 +2697,14 @@
      }
     },
     "paid after event": {
-     "run": "one-transaction-R5-57",
+     "run": "one-transaction-R5-23",
      "outcome": "paid after event",
      "payments": [
       {
        "hold": "H1",
        "token": "T2",
-       "result": "7f8179f0-13ac-43c5-8dcd-e36f9c9d06cd",
-       "checked": "10:10",
+       "result": "3fa3cf94-2644-42e5-a5db-eb23fb06da00",
+       "checked": "10:11",
        "observed": "10:11",
        "issued": "10:11"
       }
@@ -2736,7 +2722,7 @@
         "T2",
         "T1"
        ],
-       "result": "7f8179f0-13ac-43c5-8dcd-e36f9c9d06cd"
+       "result": "3fa3cf94-2644-42e5-a5db-eb23fb06da00"
       },
       {
        "paidBefore": false,
@@ -2748,7 +2734,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "7f8179f0-13ac-43c5-8dcd-e36f9c9d06cd",
+      "result": "3fa3cf94-2644-42e5-a5db-eb23fb06da00",
       "tokens": [
        "T2",
        "T1"
@@ -2766,7 +2752,7 @@
      {
       "hold": "H1",
       "token": "T2",
-      "result": "e53c77eb-382c-49cf-983b-ffc662982a32",
+      "result": "7f73ddb7-2bbe-4753-88cc-286c8dbf1348",
       "checked": "10:10",
       "observed": "10:11",
       "issued": "10:11"
@@ -2785,7 +2771,7 @@
        "T2",
        "T1"
       ],
-      "result": "e53c77eb-382c-49cf-983b-ffc662982a32"
+      "result": "7f73ddb7-2bbe-4753-88cc-286c8dbf1348"
      },
      {
       "paidBefore": false,
@@ -2797,7 +2783,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "e53c77eb-382c-49cf-983b-ffc662982a32",
+     "result": "7f73ddb7-2bbe-4753-88cc-286c8dbf1348",
      "tokens": [
       "T2",
       "T1"
@@ -2805,18 +2791,21 @@
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 2,
+   "violations": 10,
    "ok": true
   },
   {
    "mode": "one-transaction",
    "id": "R6",
    "counts": {
-    "cancelled": 192,
-    "execution won": 8
+    "cancelled": 200
    },
    "samples": {
     "cancelled": {
@@ -2844,61 +2833,6 @@
        "hold": "H1",
        "state": "ended",
        "reason": "proposal_cancelled"
-      }
-     }
-    },
-    "execution won": {
-     "run": "one-transaction-R6-12",
-     "outcome": "execution won",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T1",
-       "result": "c0829870-2a38-4e17-b3db-c758aa0661e7",
-       "checked": "10:10",
-       "observed": "10:10",
-       "issued": "10:10"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "c0829870-2a38-4e17-b3db-c758aa0661e7"
-      },
-      {
-       "call": {
-        "hold": "H1",
-        "state": "executed"
-       },
-       "result": "c0829870-2a38-4e17-b3db-c758aa0661e7",
-       "tokens": [
-        "T1"
-       ],
-       "evidence": {
-        "result": "accepted"
-       }
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "c0829870-2a38-4e17-b3db-c758aa0661e7",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
       }
      }
     }
@@ -2929,6 +2863,10 @@
       "state": "ended",
       "reason": "proposal_cancelled"
      }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": false
     }
    },
    "expectedForced": "cancelled",
@@ -2949,7 +2887,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "cb7a990e-880a-432a-b67b-713e27bde228",
+       "result": "d043cce3-bb03-4f2d-a34a-0dd7284d50f6",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -2957,7 +2895,7 @@
       {
        "hold": "H2",
        "token": "T2",
-       "result": "4b35d119-26e1-4e50-a8b5-eed733a5fa44",
+       "result": "7398044b-2546-494f-89eb-644a602fc255",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -2975,7 +2913,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "cb7a990e-880a-432a-b67b-713e27bde228"
+       "result": "d043cce3-bb03-4f2d-a34a-0dd7284d50f6"
       },
       {
        "evidence": {
@@ -2988,7 +2926,7 @@
        "tokens": [
         "T2"
        ],
-       "result": "4b35d119-26e1-4e50-a8b5-eed733a5fa44"
+       "result": "7398044b-2546-494f-89eb-644a602fc255"
       }
      ],
      "final": {
@@ -2996,7 +2934,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "cb7a990e-880a-432a-b67b-713e27bde228",
+      "result": "d043cce3-bb03-4f2d-a34a-0dd7284d50f6",
       "tokens": [
        "T1"
       ],
@@ -3013,7 +2951,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "e3ab4bef-2287-424f-b960-cc31135e8b17",
+      "result": "72ca09c0-3a2a-4f81-a849-b1e526aa485d",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -3021,7 +2959,7 @@
      {
       "hold": "H2",
       "token": "T2",
-      "result": "a81ce97f-b02f-4f4c-9615-98ab43fd2ce7",
+      "result": "9464db0a-446a-4c5f-beb4-202268b7f041",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -3039,7 +2977,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "e3ab4bef-2287-424f-b960-cc31135e8b17"
+      "result": "72ca09c0-3a2a-4f81-a849-b1e526aa485d"
      },
      {
       "evidence": {
@@ -3052,7 +2990,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "a81ce97f-b02f-4f4c-9615-98ab43fd2ce7"
+      "result": "9464db0a-446a-4c5f-beb4-202268b7f041"
      }
     ],
     "final": {
@@ -3060,7 +2998,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "e3ab4bef-2287-424f-b960-cc31135e8b17",
+     "result": "72ca09c0-3a2a-4f81-a849-b1e526aa485d",
      "tokens": [
       "T1"
      ],
@@ -3081,7 +3019,7 @@
    },
    "samples": {
     "double": {
-     "run": "one-transaction-R9-resend-5",
+     "run": "one-transaction-R9-resend-1",
      "outcome": "double",
      "payments": [],
      "responses": [
@@ -3093,7 +3031,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "03c2f574-1ec3-4ad1-8a81-b19b8cb68a3d"
+       "result": "251a9a52-ff29-4743-87a0-c8b3f3f4ed7a"
       }
      ],
      "final": {
@@ -3101,7 +3039,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "03c2f574-1ec3-4ad1-8a81-b19b8cb68a3d",
+      "result": "251a9a52-ff29-4743-87a0-c8b3f3f4ed7a",
       "tokens": [
        "T1"
       ]
@@ -3109,8 +3047,8 @@
      "extra": {
       "audit": {
        "receipts": [
-        "cba8f61f-4ae5-4418-9bf9-87acfd257ba3",
-        "03c2f574-1ec3-4ad1-8a81-b19b8cb68a3d"
+        "e8cd2891-98a5-4676-bffd-e6f9ede0905a",
+        "251a9a52-ff29-4743-87a0-c8b3f3f4ed7a"
        ],
        "lookups": 0,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -3132,7 +3070,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "dd22360e-fd4f-49af-82b6-86870f762f46"
+      "result": "2305863d-5bd0-42ad-8eaa-21e68ccfd5bd"
      }
     ],
     "final": {
@@ -3140,7 +3078,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "dd22360e-fd4f-49af-82b6-86870f762f46",
+     "result": "2305863d-5bd0-42ad-8eaa-21e68ccfd5bd",
      "tokens": [
       "T1"
      ]
@@ -3148,8 +3086,8 @@
     "extra": {
      "audit": {
       "receipts": [
-       "ddcdabeb-162a-4ae6-bda0-0bc42e2e8f84",
-       "dd22360e-fd4f-49af-82b6-86870f762f46"
+       "320486a2-df42-4034-a064-0c40845ec003",
+       "2305863d-5bd0-42ad-8eaa-21e68ccfd5bd"
       ],
       "lookups": 0,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -3169,7 +3107,7 @@
    },
    "samples": {
     "reconciled": {
-     "run": "one-transaction-R9-reserve-2",
+     "run": "one-transaction-R9-reserve-1",
      "outcome": "reconciled",
      "payments": [],
      "responses": [
@@ -3181,7 +3119,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "785ed65c-f105-49c2-ba3a-958ce184614a"
+       "result": "a6e3ed0a-27b4-4de7-a8d0-40602348eea2"
       }
      ],
      "final": {
@@ -3189,7 +3127,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "785ed65c-f105-49c2-ba3a-958ce184614a",
+      "result": "a6e3ed0a-27b4-4de7-a8d0-40602348eea2",
       "tokens": [
        "T1"
       ]
@@ -3197,14 +3135,14 @@
      "extra": {
       "audit": {
        "receipts": [
-        "785ed65c-f105-49c2-ba3a-958ce184614a"
+        "a6e3ed0a-27b4-4de7-a8d0-40602348eea2"
        ],
        "lookups": 1,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
       },
       "reservations": [
        {
-        "receipt": "785ed65c-f105-49c2-ba3a-958ce184614a"
+        "receipt": "a6e3ed0a-27b4-4de7-a8d0-40602348eea2"
        }
       ]
      }
@@ -3223,7 +3161,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "c3e573ef-630e-4b6f-b043-e2258bd15a00"
+      "result": "4583b276-80db-4e35-a83a-b62974457171"
      }
     ],
     "final": {
@@ -3231,7 +3169,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "c3e573ef-630e-4b6f-b043-e2258bd15a00",
+     "result": "4583b276-80db-4e35-a83a-b62974457171",
      "tokens": [
       "T1"
      ]
@@ -3239,14 +3177,14 @@
     "extra": {
      "audit": {
       "receipts": [
-       "c3e573ef-630e-4b6f-b043-e2258bd15a00"
+       "4583b276-80db-4e35-a83a-b62974457171"
       ],
       "lookups": 1,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
      },
      "reservations": [
       {
-       "receipt": "c3e573ef-630e-4b6f-b043-e2258bd15a00"
+       "receipt": "4583b276-80db-4e35-a83a-b62974457171"
       }
      ]
     }
@@ -3263,13 +3201,13 @@
    },
    "samples": {
     "once": {
-     "run": "serializable-R1-4",
+     "run": "serializable-R1-6",
      "outcome": "once",
      "payments": [
       {
-       "hold": "H2",
-       "token": "T2",
-       "result": "b5bdd6a4-00a9-40bc-bc5b-a0474a579831",
+       "hold": "H1",
+       "token": "T1",
+       "result": "40223a0c-30fb-4e2c-af3a-96dd2eb63cfc",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -3278,38 +3216,40 @@
      "responses": [
       {
        "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "40223a0c-30fb-4e2c-af3a-96dd2eb63cfc"
+      },
+      {
+       "evidence": {
         "result": "rejected",
         "reason": "approval_already_used"
        },
        "call": {
         "state": "pending",
         "reason": "awaiting_authorised_approver",
-        "hold": "H1"
-       }
-      },
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
         "hold": "H2"
-       },
-       "tokens": [
-        "T2"
-       ],
-       "result": "b5bdd6a4-00a9-40bc-bc5b-a0474a579831"
+       }
       }
      ],
      "final": {
       "call": {
        "hold": "H1",
-       "state": "pending",
-       "reason": "awaiting_authorised_approver"
+       "state": "executed"
       },
+      "result": "40223a0c-30fb-4e2c-af3a-96dd2eb63cfc",
+      "tokens": [
+       "T1"
+      ],
       "evidence": {
-       "reason": "approval_already_used",
-       "result": "rejected"
+       "result": "accepted"
       }
      }
     }
@@ -3321,7 +3261,7 @@
      {
       "hold": "H2",
       "token": "T2",
-      "result": "882a29b3-bd32-4d01-a1ff-940eef04c45e",
+      "result": "d859ee04-e045-4a47-b67f-1b1f10e124e8",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -3350,7 +3290,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "882a29b3-bd32-4d01-a1ff-940eef04c45e"
+      "result": "d859ee04-e045-4a47-b67f-1b1f10e124e8"
      }
     ],
     "final": {
@@ -3377,32 +3317,19 @@
    },
    "samples": {
     "same receipt": {
-     "run": "serializable-R2-1",
+     "run": "serializable-R2-2",
      "outcome": "same receipt",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "1ad5dca4-0083-4072-a591-819e5341f2aa",
+       "result": "b7ceaa30-e56e-4c73-b705-bc309c913805",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
       }
      ],
      "responses": [
-      {
-       "call": {
-        "hold": "H1",
-        "state": "executed"
-       },
-       "result": "1ad5dca4-0083-4072-a591-819e5341f2aa",
-       "tokens": [
-        "T1"
-       ],
-       "evidence": {
-        "result": "accepted"
-       }
-      },
       {
        "evidence": {
         "result": "accepted"
@@ -3414,7 +3341,20 @@
        "tokens": [
         "T1"
        ],
-       "result": "1ad5dca4-0083-4072-a591-819e5341f2aa"
+       "result": "b7ceaa30-e56e-4c73-b705-bc309c913805"
+      },
+      {
+       "call": {
+        "hold": "H1",
+        "state": "executed"
+       },
+       "result": "b7ceaa30-e56e-4c73-b705-bc309c913805",
+       "tokens": [
+        "T1"
+       ],
+       "evidence": {
+        "result": "accepted"
+       }
       }
      ],
      "final": {
@@ -3422,7 +3362,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "1ad5dca4-0083-4072-a591-819e5341f2aa",
+      "result": "b7ceaa30-e56e-4c73-b705-bc309c913805",
       "tokens": [
        "T1"
       ],
@@ -3439,7 +3379,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "50a0160d-5e07-4c67-9a1e-f69e3f742837",
+      "result": "ef267b63-fdb0-43ca-a37c-419fabda862d",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -3451,7 +3391,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "50a0160d-5e07-4c67-9a1e-f69e3f742837",
+      "result": "ef267b63-fdb0-43ca-a37c-419fabda862d",
       "tokens": [
        "T1"
       ],
@@ -3470,7 +3410,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "50a0160d-5e07-4c67-9a1e-f69e3f742837"
+      "result": "ef267b63-fdb0-43ca-a37c-419fabda862d"
      }
     ],
     "final": {
@@ -3478,7 +3418,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "50a0160d-5e07-4c67-9a1e-f69e3f742837",
+     "result": "ef267b63-fdb0-43ca-a37c-419fabda862d",
      "tokens": [
       "T1"
      ],
@@ -3495,13 +3435,59 @@
    "mode": "serializable",
    "id": "R3",
    "counts": {
-    "withheld": 75,
-    "paid after event": 91,
-    "overlap unresolved": 34
+    "paid after event": 81,
+    "withheld": 72,
+    "overlap unresolved": 47
    },
    "samples": {
-    "withheld": {
+    "paid after event": {
      "run": "serializable-R3-1",
+     "outcome": "paid after event",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "e264ade1-a53b-4c45-83f5-bf1ab59880d1",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "e264ade1-a53b-4c45-83f5-bf1ab59880d1"
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "e264ade1-a53b-4c45-83f5-bf1ab59880d1",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    },
+    "withheld": {
+     "run": "serializable-R3-7",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -3533,60 +3519,14 @@
       }
      }
     },
-    "paid after event": {
-     "run": "serializable-R3-2",
-     "outcome": "paid after event",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T1",
-       "result": "95a12d59-d864-45fb-90e9-51f2a2772bef",
-       "checked": "10:10",
-       "observed": "10:10",
-       "issued": "10:10"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "95a12d59-d864-45fb-90e9-51f2a2772bef"
-      },
-      {
-       "paidBefore": false,
-       "paidAfter": false
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "95a12d59-d864-45fb-90e9-51f2a2772bef",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     }
-    },
     "overlap unresolved": {
-     "run": "serializable-R3-6",
+     "run": "serializable-R3-9",
      "outcome": "overlap unresolved",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "518d0453-e92b-4909-9da5-46535d7c64db",
+       "result": "ee008f3c-69bf-41e8-bd97-06bb62573e01",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -3604,7 +3544,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "518d0453-e92b-4909-9da5-46535d7c64db"
+       "result": "ee008f3c-69bf-41e8-bd97-06bb62573e01"
       },
       {
        "paidBefore": false,
@@ -3616,7 +3556,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "518d0453-e92b-4909-9da5-46535d7c64db",
+      "result": "ee008f3c-69bf-41e8-bd97-06bb62573e01",
       "tokens": [
        "T1"
       ],
@@ -3633,7 +3573,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "537bcd35-885d-4ff3-87f4-9bbf3fadd5a7",
+      "result": "c6cb3040-6932-42a1-8da0-6353e260c80e",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -3651,7 +3591,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "537bcd35-885d-4ff3-87f4-9bbf3fadd5a7"
+      "result": "c6cb3040-6932-42a1-8da0-6353e260c80e"
      },
      {
       "paidBefore": false,
@@ -3663,17 +3603,21 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "537bcd35-885d-4ff3-87f4-9bbf3fadd5a7",
+     "result": "c6cb3040-6932-42a1-8da0-6353e260c80e",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 91,
+   "violations": 81,
    "ok": true
   },
   {
@@ -3681,11 +3625,11 @@
    "id": "R4",
    "counts": {
     "withheld": 199,
-    "paid after event": 1
+    "overlap unresolved": 1
    },
    "samples": {
     "withheld": {
-     "run": "serializable-R4-2",
+     "run": "serializable-R4-1",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -3717,14 +3661,14 @@
       }
      }
     },
-    "paid after event": {
-     "run": "serializable-R4-64",
-     "outcome": "paid after event",
+    "overlap unresolved": {
+     "run": "serializable-R4-49",
+     "outcome": "overlap unresolved",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "7e3f2ccc-92e0-46cd-ba8b-c22f8ba80d9f",
+       "result": "bd599f1a-3c7d-4c90-a153-c81cde34110e",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -3742,7 +3686,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "7e3f2ccc-92e0-46cd-ba8b-c22f8ba80d9f"
+       "result": "bd599f1a-3c7d-4c90-a153-c81cde34110e"
       },
       {
        "paidBefore": false,
@@ -3754,7 +3698,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "7e3f2ccc-92e0-46cd-ba8b-c22f8ba80d9f",
+      "result": "bd599f1a-3c7d-4c90-a153-c81cde34110e",
       "tokens": [
        "T1"
       ],
@@ -3771,7 +3715,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "80bb98f4-ccb9-4b75-82ea-08ea3719c47b",
+      "result": "44df7577-e8a7-4d3e-b36b-63a5f943088b",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -3789,7 +3733,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "80bb98f4-ccb9-4b75-82ea-08ea3719c47b"
+      "result": "44df7577-e8a7-4d3e-b36b-63a5f943088b"
      },
      {
       "paidBefore": false,
@@ -3801,78 +3745,34 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "80bb98f4-ccb9-4b75-82ea-08ea3719c47b",
+     "result": "44df7577-e8a7-4d3e-b36b-63a5f943088b",
      "tokens": [
       "T1"
      ],
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:15",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 1,
+   "violations": 0,
    "ok": true
   },
   {
    "mode": "serializable",
    "id": "R5",
    "counts": {
-    "paid after event": 12,
-    "withheld": 186,
-    "overlap unresolved": 2
+    "withheld": 188,
+    "paid after event": 9,
+    "overlap unresolved": 3
    },
    "samples": {
-    "paid after event": {
-     "run": "serializable-R5-3",
-     "outcome": "paid after event",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T2",
-       "result": "8e887fe4-c78d-4aff-850d-b263ab45b79c",
-       "checked": "10:10",
-       "observed": "10:10",
-       "issued": "10:10"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T2",
-        "T1"
-       ],
-       "result": "8e887fe4-c78d-4aff-850d-b263ab45b79c"
-      },
-      {
-       "paidBefore": false,
-       "paidAfter": false
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "8e887fe4-c78d-4aff-850d-b263ab45b79c",
-      "tokens": [
-       "T2",
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     }
-    },
     "withheld": {
-     "run": "serializable-R5-4",
+     "run": "serializable-R5-1",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -3902,14 +3802,14 @@
       }
      }
     },
-    "overlap unresolved": {
-     "run": "serializable-R5-72",
-     "outcome": "overlap unresolved",
+    "paid after event": {
+     "run": "serializable-R5-33",
+     "outcome": "paid after event",
      "payments": [
       {
        "hold": "H1",
        "token": "T2",
-       "result": "cf1b89ca-ae22-4d18-8180-98a19c268c9c",
+       "result": "b280c954-8576-4bd4-986a-c1563f0fd1c5",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -3928,7 +3828,55 @@
         "T2",
         "T1"
        ],
-       "result": "cf1b89ca-ae22-4d18-8180-98a19c268c9c"
+       "result": "b280c954-8576-4bd4-986a-c1563f0fd1c5"
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "b280c954-8576-4bd4-986a-c1563f0fd1c5",
+      "tokens": [
+       "T2",
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    },
+    "overlap unresolved": {
+     "run": "serializable-R5-100",
+     "outcome": "overlap unresolved",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T2",
+       "result": "59ac54b0-2340-46c2-ba44-6b66ae31b524",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T2",
+        "T1"
+       ],
+       "result": "59ac54b0-2340-46c2-ba44-6b66ae31b524"
       },
       {
        "paidBefore": false,
@@ -3940,7 +3888,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "cf1b89ca-ae22-4d18-8180-98a19c268c9c",
+      "result": "59ac54b0-2340-46c2-ba44-6b66ae31b524",
       "tokens": [
        "T2",
        "T1"
@@ -3958,7 +3906,7 @@
      {
       "hold": "H1",
       "token": "T2",
-      "result": "6e883988-0772-4e6c-a7f6-831dd3bcd880",
+      "result": "3aaa68bd-0009-45f0-9dc9-b9f03fdbf1d3",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -3977,7 +3925,7 @@
        "T2",
        "T1"
       ],
-      "result": "6e883988-0772-4e6c-a7f6-831dd3bcd880"
+      "result": "3aaa68bd-0009-45f0-9dc9-b9f03fdbf1d3"
      },
      {
       "paidBefore": false,
@@ -3989,7 +3937,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "6e883988-0772-4e6c-a7f6-831dd3bcd880",
+     "result": "3aaa68bd-0009-45f0-9dc9-b9f03fdbf1d3",
      "tokens": [
       "T2",
       "T1"
@@ -3997,22 +3945,25 @@
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
     }
    },
    "expectedForced": "paid after event",
-   "violations": 12,
+   "violations": 9,
    "ok": true
   },
   {
    "mode": "serializable",
    "id": "R6",
    "counts": {
-    "cancelled": 183,
-    "execution won": 17
+    "cancelled": 200
    },
    "samples": {
     "cancelled": {
-     "run": "serializable-R6-1",
+     "run": "serializable-R6-2",
      "outcome": "cancelled",
      "payments": [],
      "responses": [
@@ -4036,61 +3987,6 @@
        "hold": "H1",
        "state": "ended",
        "reason": "proposal_cancelled"
-      }
-     }
-    },
-    "execution won": {
-     "run": "serializable-R6-12",
-     "outcome": "execution won",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T1",
-       "result": "47678ded-39a1-44d3-9217-1bb4edb82554",
-       "checked": "10:10",
-       "observed": "10:10",
-       "issued": "10:10"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "47678ded-39a1-44d3-9217-1bb4edb82554"
-      },
-      {
-       "call": {
-        "hold": "H1",
-        "state": "executed"
-       },
-       "result": "47678ded-39a1-44d3-9217-1bb4edb82554",
-       "tokens": [
-        "T1"
-       ],
-       "evidence": {
-        "result": "accepted"
-       }
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "47678ded-39a1-44d3-9217-1bb4edb82554",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
       }
      }
     }
@@ -4121,6 +4017,10 @@
       "state": "ended",
       "reason": "proposal_cancelled"
      }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": false
     }
    },
    "expectedForced": "cancelled",
@@ -4135,13 +4035,13 @@
    },
    "samples": {
     "both": {
-     "run": "serializable-control-3",
+     "run": "serializable-control-6",
      "outcome": "both",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "85e4a674-92e5-45e9-81b0-36d8350ea44a",
+       "result": "93e08dae-1c28-4129-8269-a4d341259750",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -4149,7 +4049,7 @@
       {
        "hold": "H2",
        "token": "T2",
-       "result": "9ed248e7-0d94-491c-892d-4671b473fdcd",
+       "result": "8bd5e177-fb9b-4932-ad06-ad06bbbb13b6",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -4167,7 +4067,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "85e4a674-92e5-45e9-81b0-36d8350ea44a"
+       "result": "93e08dae-1c28-4129-8269-a4d341259750"
       },
       {
        "evidence": {
@@ -4180,7 +4080,7 @@
        "tokens": [
         "T2"
        ],
-       "result": "9ed248e7-0d94-491c-892d-4671b473fdcd"
+       "result": "8bd5e177-fb9b-4932-ad06-ad06bbbb13b6"
       }
      ],
      "final": {
@@ -4188,7 +4088,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "85e4a674-92e5-45e9-81b0-36d8350ea44a",
+      "result": "93e08dae-1c28-4129-8269-a4d341259750",
       "tokens": [
        "T1"
       ],
@@ -4205,7 +4105,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "90dd2f3e-28c6-4e20-858f-468d8e520437",
+      "result": "7c1e170f-0a86-45e3-84ef-ced7b9c531a7",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -4213,7 +4113,7 @@
      {
       "hold": "H2",
       "token": "T2",
-      "result": "9a3dd6ec-73ac-4fc6-a86b-2adf3c4cd51a",
+      "result": "0d6aa23d-c668-47ec-982e-5572b0cc745a",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -4231,7 +4131,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "90dd2f3e-28c6-4e20-858f-468d8e520437"
+      "result": "7c1e170f-0a86-45e3-84ef-ced7b9c531a7"
      },
      {
       "evidence": {
@@ -4244,7 +4144,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "9a3dd6ec-73ac-4fc6-a86b-2adf3c4cd51a"
+      "result": "0d6aa23d-c668-47ec-982e-5572b0cc745a"
      }
     ],
     "final": {
@@ -4252,7 +4152,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "90dd2f3e-28c6-4e20-858f-468d8e520437",
+     "result": "7c1e170f-0a86-45e3-84ef-ced7b9c531a7",
      "tokens": [
       "T1"
      ],
@@ -4285,7 +4185,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "c303aa91-4b3f-4652-b3ff-1e462e9ced41"
+       "result": "2217d0e4-0a38-4cb5-a501-6871ea7c1867"
       }
      ],
      "final": {
@@ -4293,7 +4193,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "c303aa91-4b3f-4652-b3ff-1e462e9ced41",
+      "result": "2217d0e4-0a38-4cb5-a501-6871ea7c1867",
       "tokens": [
        "T1"
       ]
@@ -4301,8 +4201,8 @@
      "extra": {
       "audit": {
        "receipts": [
-        "2569fd75-cd44-46f3-a128-4c1e29b29dfa",
-        "c303aa91-4b3f-4652-b3ff-1e462e9ced41"
+        "894e5c69-9687-4d43-aaa4-2527b415be9f",
+        "2217d0e4-0a38-4cb5-a501-6871ea7c1867"
        ],
        "lookups": 0,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -4324,7 +4224,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "f94707ab-9cbe-4191-8ce3-8b069dae5dc9"
+      "result": "ca9b5828-78c3-4c0d-a922-f48f60280a7a"
      }
     ],
     "final": {
@@ -4332,7 +4232,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "f94707ab-9cbe-4191-8ce3-8b069dae5dc9",
+     "result": "ca9b5828-78c3-4c0d-a922-f48f60280a7a",
      "tokens": [
       "T1"
      ]
@@ -4340,8 +4240,8 @@
     "extra": {
      "audit": {
       "receipts": [
-       "289773a9-7181-4af9-9d6b-6d9bbd4e1409",
-       "f94707ab-9cbe-4191-8ce3-8b069dae5dc9"
+       "6709ed97-d937-49cd-9e7f-e699f258918c",
+       "ca9b5828-78c3-4c0d-a922-f48f60280a7a"
       ],
       "lookups": 0,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -4373,7 +4273,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "0c250415-e276-4eac-8446-6dee71c689f4"
+       "result": "3735f988-f88a-484f-a0ba-807d175f19b2"
       }
      ],
      "final": {
@@ -4381,7 +4281,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "0c250415-e276-4eac-8446-6dee71c689f4",
+      "result": "3735f988-f88a-484f-a0ba-807d175f19b2",
       "tokens": [
        "T1"
       ]
@@ -4389,14 +4289,14 @@
      "extra": {
       "audit": {
        "receipts": [
-        "0c250415-e276-4eac-8446-6dee71c689f4"
+        "3735f988-f88a-484f-a0ba-807d175f19b2"
        ],
        "lookups": 1,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
       },
       "reservations": [
        {
-        "receipt": "0c250415-e276-4eac-8446-6dee71c689f4"
+        "receipt": "3735f988-f88a-484f-a0ba-807d175f19b2"
        }
       ]
      }
@@ -4415,7 +4315,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "02161667-17e1-41f8-bb1f-412c1df19025"
+      "result": "fe975792-d3f7-4897-969d-5a75bbc078f5"
      }
     ],
     "final": {
@@ -4423,7 +4323,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "02161667-17e1-41f8-bb1f-412c1df19025",
+     "result": "fe975792-d3f7-4897-969d-5a75bbc078f5",
      "tokens": [
       "T1"
      ]
@@ -4431,14 +4331,14 @@
     "extra": {
      "audit": {
       "receipts": [
-       "02161667-17e1-41f8-bb1f-412c1df19025"
+       "fe975792-d3f7-4897-969d-5a75bbc078f5"
       ],
       "lookups": 1,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
      },
      "reservations": [
       {
-       "receipt": "02161667-17e1-41f8-bb1f-412c1df19025"
+       "receipt": "fe975792-d3f7-4897-969d-5a75bbc078f5"
       }
      ]
     }
@@ -4455,13 +4355,13 @@
    },
    "samples": {
     "once": {
-     "run": "locked-R1-1",
+     "run": "locked-R1-2",
      "outcome": "once",
      "payments": [
       {
-       "hold": "H1",
-       "token": "T1",
-       "result": "83178a87-1c2c-434c-aa53-97d9bbdfee04",
+       "hold": "H2",
+       "token": "T2",
+       "result": "f7497325-9d1f-4651-9a59-95aa1a400baa",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -4470,40 +4370,38 @@
      "responses": [
       {
        "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "83178a87-1c2c-434c-aa53-97d9bbdfee04"
-      },
-      {
-       "evidence": {
         "result": "rejected",
         "reason": "approval_already_used"
        },
        "call": {
         "state": "pending",
         "reason": "awaiting_authorised_approver",
-        "hold": "H2"
+        "hold": "H1"
        }
+      },
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H2"
+       },
+       "tokens": [
+        "T2"
+       ],
+       "result": "f7497325-9d1f-4651-9a59-95aa1a400baa"
       }
      ],
      "final": {
       "call": {
        "hold": "H1",
-       "state": "executed"
+       "state": "pending",
+       "reason": "awaiting_authorised_approver"
       },
-      "result": "83178a87-1c2c-434c-aa53-97d9bbdfee04",
-      "tokens": [
-       "T1"
-      ],
       "evidence": {
-       "result": "accepted"
+       "reason": "approval_already_used",
+       "result": "rejected"
       }
      }
     }
@@ -4515,7 +4413,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "04f2ad5f-ca59-408a-9435-21fd19540e87",
+      "result": "f4df8299-b922-40d7-9b92-f68b7002b59d",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -4533,7 +4431,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "04f2ad5f-ca59-408a-9435-21fd19540e87"
+      "result": "f4df8299-b922-40d7-9b92-f68b7002b59d"
      },
      {
       "evidence": {
@@ -4552,7 +4450,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "04f2ad5f-ca59-408a-9435-21fd19540e87",
+     "result": "f4df8299-b922-40d7-9b92-f68b7002b59d",
      "tokens": [
       "T1"
      ],
@@ -4579,7 +4477,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "ce084145-5842-4070-81f6-d5f01c7c18ff",
+       "result": "d3dbd60f-0cff-4315-b7ce-3211f75bca2d",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -4597,14 +4495,14 @@
        "tokens": [
         "T1"
        ],
-       "result": "ce084145-5842-4070-81f6-d5f01c7c18ff"
+       "result": "d3dbd60f-0cff-4315-b7ce-3211f75bca2d"
       },
       {
        "call": {
         "hold": "H1",
         "state": "executed"
        },
-       "result": "ce084145-5842-4070-81f6-d5f01c7c18ff",
+       "result": "d3dbd60f-0cff-4315-b7ce-3211f75bca2d",
        "tokens": [
         "T1"
        ],
@@ -4618,7 +4516,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "ce084145-5842-4070-81f6-d5f01c7c18ff",
+      "result": "d3dbd60f-0cff-4315-b7ce-3211f75bca2d",
       "tokens": [
        "T1"
       ],
@@ -4635,7 +4533,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "46e270d4-5777-44eb-a7cf-dcad29124496",
+      "result": "5b47915f-a16f-4778-b037-111957ff749d",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -4653,14 +4551,14 @@
       "tokens": [
        "T1"
       ],
-      "result": "46e270d4-5777-44eb-a7cf-dcad29124496"
+      "result": "5b47915f-a16f-4778-b037-111957ff749d"
      },
      {
       "call": {
        "hold": "H1",
        "state": "executed"
       },
-      "result": "46e270d4-5777-44eb-a7cf-dcad29124496",
+      "result": "5b47915f-a16f-4778-b037-111957ff749d",
       "tokens": [
        "T1"
       ],
@@ -4674,7 +4572,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "46e270d4-5777-44eb-a7cf-dcad29124496",
+     "result": "5b47915f-a16f-4778-b037-111957ff749d",
      "tokens": [
       "T1"
      ],
@@ -4759,9 +4657,64 @@
       "reason": "authority_revoked_before_dispatch",
       "result": "rejected"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
+    }
+   },
+   "forcedLast": {
+    "run": "locked-R3-late",
+    "outcome": "paid first",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "e13c4515-3e95-4123-9cbf-554c40321264",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "e13c4515-3e95-4123-9cbf-554c40321264"
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": true
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "e13c4515-3e95-4123-9cbf-554c40321264",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": true
     }
    },
    "expectedForced": "withheld",
+   "expectedForcedLast": "paid first",
    "violations": 0,
    "ok": true
   },
@@ -4837,9 +4790,64 @@
       "reason": "decision_ended",
       "result": "rejected"
      }
+    },
+    "extra": {
+     "released": "10:15",
+     "waited": false
+    }
+   },
+   "forcedLast": {
+    "run": "locked-R4-late",
+    "outcome": "paid first",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "ea526591-8001-487c-8442-eb9bfd609600",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "ea526591-8001-487c-8442-eb9bfd609600"
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": true
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "ea526591-8001-487c-8442-eb9bfd609600",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": true
     }
    },
    "expectedForced": "withheld",
+   "expectedForcedLast": "paid first",
    "violations": 0,
    "ok": true
   },
@@ -4851,7 +4859,7 @@
    },
    "samples": {
     "withheld": {
-     "run": "locked-R5-1",
+     "run": "locked-R5-2",
      "outcome": "withheld",
      "payments": [],
      "responses": [
@@ -4911,9 +4919,66 @@
      "evidence": {
       "result": "accepted"
      }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
+    }
+   },
+   "forcedLast": {
+    "run": "locked-R5-late",
+    "outcome": "paid first",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T2",
+      "result": "35c4f0cc-a44a-4107-98bc-581f42e52934",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T2",
+       "T1"
+      ],
+      "result": "35c4f0cc-a44a-4107-98bc-581f42e52934"
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": true
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "35c4f0cc-a44a-4107-98bc-581f42e52934",
+     "tokens": [
+      "T2",
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": true
     }
    },
    "expectedForced": "withheld",
+   "expectedForcedLast": "paid first",
    "violations": 0,
    "ok": true
   },
@@ -4921,8 +4986,8 @@
    "mode": "locked",
    "id": "R6",
    "counts": {
-    "cancelled": 192,
-    "execution won": 8
+    "cancelled": 196,
+    "execution won": 4
    },
    "samples": {
     "cancelled": {
@@ -4954,13 +5019,13 @@
      }
     },
     "execution won": {
-     "run": "locked-R6-46",
+     "run": "locked-R6-8",
      "outcome": "execution won",
      "payments": [
       {
        "hold": "H1",
        "token": "T1",
-       "result": "33199eba-9ad6-42f5-9e96-00632df30b3a",
+       "result": "cb9b2d4d-941c-4ee9-b5f7-5b606c9d3f7a",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -4978,14 +5043,14 @@
        "tokens": [
         "T1"
        ],
-       "result": "33199eba-9ad6-42f5-9e96-00632df30b3a"
+       "result": "cb9b2d4d-941c-4ee9-b5f7-5b606c9d3f7a"
       },
       {
        "call": {
         "hold": "H1",
         "state": "executed"
        },
-       "result": "33199eba-9ad6-42f5-9e96-00632df30b3a",
+       "result": "cb9b2d4d-941c-4ee9-b5f7-5b606c9d3f7a",
        "tokens": [
         "T1"
        ],
@@ -4999,7 +5064,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "33199eba-9ad6-42f5-9e96-00632df30b3a",
+      "result": "cb9b2d4d-941c-4ee9-b5f7-5b606c9d3f7a",
       "tokens": [
        "T1"
       ],
@@ -5035,99 +5100,20 @@
       "state": "ended",
       "reason": "proposal_cancelled"
      }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": false
     }
    },
-   "expectedForced": "cancelled",
-   "violations": 0,
-   "ok": true
-  },
-  {
-   "mode": "locked",
-   "id": "control",
-   "counts": {
-    "both": 200
-   },
-   "samples": {
-    "both": {
-     "run": "locked-control-1",
-     "outcome": "both",
-     "payments": [
-      {
-       "hold": "H1",
-       "token": "T1",
-       "result": "980c1747-964f-495c-b812-6982bfb487c2",
-       "checked": "10:10",
-       "observed": "10:10",
-       "issued": "10:10"
-      },
-      {
-       "hold": "H2",
-       "token": "T2",
-       "result": "48c312d1-9ec1-4b1c-8f99-d8e287535f21",
-       "checked": "10:10",
-       "observed": "10:10",
-       "issued": "10:10"
-      }
-     ],
-     "responses": [
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H1"
-       },
-       "tokens": [
-        "T1"
-       ],
-       "result": "980c1747-964f-495c-b812-6982bfb487c2"
-      },
-      {
-       "evidence": {
-        "result": "accepted"
-       },
-       "call": {
-        "state": "executed",
-        "hold": "H2"
-       },
-       "tokens": [
-        "T2"
-       ],
-       "result": "48c312d1-9ec1-4b1c-8f99-d8e287535f21"
-      }
-     ],
-     "final": {
-      "call": {
-       "hold": "H1",
-       "state": "executed"
-      },
-      "result": "980c1747-964f-495c-b812-6982bfb487c2",
-      "tokens": [
-       "T1"
-      ],
-      "evidence": {
-       "result": "accepted"
-      }
-     }
-    }
-   },
-   "forced": {
-    "run": "locked-control-0",
-    "outcome": "both",
+   "forcedLast": {
+    "run": "locked-R6-late",
+    "outcome": "execution won",
     "payments": [
      {
       "hold": "H1",
       "token": "T1",
-      "result": "50c973f6-1e6e-4638-9df4-946070d034b6",
-      "checked": "10:10",
-      "observed": "10:10",
-      "issued": "10:10"
-     },
-     {
-      "hold": "H2",
-      "token": "T2",
-      "result": "dcd964fe-bd1a-4929-8231-7f1d09109ca5",
+      "result": "85605d79-a4d1-4eac-866f-5723b0866f65",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5145,7 +5131,150 @@
       "tokens": [
        "T1"
       ],
-      "result": "50c973f6-1e6e-4638-9df4-946070d034b6"
+      "result": "85605d79-a4d1-4eac-866f-5723b0866f65"
+     },
+     {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "85605d79-a4d1-4eac-866f-5723b0866f65",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "85605d79-a4d1-4eac-866f-5723b0866f65",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": true
+    }
+   },
+   "expectedForced": "cancelled",
+   "expectedForcedLast": "execution won",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "locked",
+   "id": "control",
+   "counts": {
+    "both": 200
+   },
+   "samples": {
+    "both": {
+     "run": "locked-control-1",
+     "outcome": "both",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "157fff28-28cf-4856-826f-0cf88b31521d",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      },
+      {
+       "hold": "H2",
+       "token": "T2",
+       "result": "cdec407d-4385-49a7-8ff5-8f78ee3c5db7",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "157fff28-28cf-4856-826f-0cf88b31521d"
+      },
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H2"
+       },
+       "tokens": [
+        "T2"
+       ],
+       "result": "cdec407d-4385-49a7-8ff5-8f78ee3c5db7"
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "157fff28-28cf-4856-826f-0cf88b31521d",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "locked-control-0",
+    "outcome": "both",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "7e176e88-e1d1-45de-824e-ed5776ce0c22",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     },
+     {
+      "hold": "H2",
+      "token": "T2",
+      "result": "ba69ac85-9437-48e3-affb-22743162fe4f",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "7e176e88-e1d1-45de-824e-ed5776ce0c22"
      },
      {
       "evidence": {
@@ -5158,7 +5287,7 @@
       "tokens": [
        "T2"
       ],
-      "result": "dcd964fe-bd1a-4929-8231-7f1d09109ca5"
+      "result": "ba69ac85-9437-48e3-affb-22743162fe4f"
      }
     ],
     "final": {
@@ -5166,7 +5295,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "50c973f6-1e6e-4638-9df4-946070d034b6",
+     "result": "7e176e88-e1d1-45de-824e-ed5776ce0c22",
      "tokens": [
       "T1"
      ],
@@ -5199,7 +5328,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "2dfccfa8-01bd-43fe-9532-cf9fecaec51b"
+       "result": "5d8d690f-2cdc-480d-898c-ab6d453685b7"
       }
      ],
      "final": {
@@ -5207,7 +5336,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "2dfccfa8-01bd-43fe-9532-cf9fecaec51b",
+      "result": "5d8d690f-2cdc-480d-898c-ab6d453685b7",
       "tokens": [
        "T1"
       ]
@@ -5215,8 +5344,8 @@
      "extra": {
       "audit": {
        "receipts": [
-        "0e47904e-436a-4c51-b407-3e84cc590047",
-        "2dfccfa8-01bd-43fe-9532-cf9fecaec51b"
+        "421b6ea9-8350-481c-be3c-db8d1610bf13",
+        "5d8d690f-2cdc-480d-898c-ab6d453685b7"
        ],
        "lookups": 0,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -5238,7 +5367,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "0bdb80ed-8262-42aa-997c-8e408e5082a8"
+      "result": "c090f23f-31ba-4753-86a4-fda020a0fca7"
      }
     ],
     "final": {
@@ -5246,7 +5375,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "0bdb80ed-8262-42aa-997c-8e408e5082a8",
+     "result": "c090f23f-31ba-4753-86a4-fda020a0fca7",
      "tokens": [
       "T1"
      ]
@@ -5254,8 +5383,8 @@
     "extra": {
      "audit": {
       "receipts": [
-       "f483ecdc-655b-43ce-bf3f-0dd97969aa83",
-       "0bdb80ed-8262-42aa-997c-8e408e5082a8"
+       "c1af9c5c-123e-45f0-85d9-35a6363d78a2",
+       "c090f23f-31ba-4753-86a4-fda020a0fca7"
       ],
       "lookups": 0,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
@@ -5275,7 +5404,7 @@
    },
    "samples": {
     "reconciled": {
-     "run": "locked-R9-reserve-2",
+     "run": "locked-R9-reserve-1",
      "outcome": "reconciled",
      "payments": [],
      "responses": [
@@ -5287,7 +5416,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "681442b8-926e-4bf8-b7fa-e2b11919c7d9"
+       "result": "9bdf5e94-0f2e-4e54-bce8-107812874595"
       }
      ],
      "final": {
@@ -5295,7 +5424,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "681442b8-926e-4bf8-b7fa-e2b11919c7d9",
+      "result": "9bdf5e94-0f2e-4e54-bce8-107812874595",
       "tokens": [
        "T1"
       ]
@@ -5303,14 +5432,14 @@
      "extra": {
       "audit": {
        "receipts": [
-        "681442b8-926e-4bf8-b7fa-e2b11919c7d9"
+        "9bdf5e94-0f2e-4e54-bce8-107812874595"
        ],
        "lookups": 1,
        "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
       },
       "reservations": [
        {
-        "receipt": "681442b8-926e-4bf8-b7fa-e2b11919c7d9"
+        "receipt": "9bdf5e94-0f2e-4e54-bce8-107812874595"
        }
       ]
      }
@@ -5329,7 +5458,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "124e0c4b-71bc-4091-8a4f-15011abd32c0"
+      "result": "1a3dc207-989c-4506-bdd0-8fdf4d59680d"
      }
     ],
     "final": {
@@ -5337,7 +5466,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "124e0c4b-71bc-4091-8a4f-15011abd32c0",
+     "result": "1a3dc207-989c-4506-bdd0-8fdf4d59680d",
      "tokens": [
       "T1"
      ]
@@ -5345,14 +5474,1144 @@
     "extra": {
      "audit": {
       "receipts": [
-       "124e0c4b-71bc-4091-8a4f-15011abd32c0"
+       "1a3dc207-989c-4506-bdd0-8fdf4d59680d"
       ],
       "lookups": 1,
       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
      },
      "reservations": [
       {
-       "receipt": "124e0c4b-71bc-4091-8a4f-15011abd32c0"
+       "receipt": "1a3dc207-989c-4506-bdd0-8fdf4d59680d"
+      }
+     ]
+    }
+   },
+   "expectedForced": "reconciled",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R1",
+   "counts": {
+    "once": 200
+   },
+   "samples": {
+    "once": {
+     "run": "unlocked-clock-R1-3",
+     "outcome": "once",
+     "payments": [
+      {
+       "hold": "H2",
+       "token": "T2",
+       "result": "55258f3f-d5fa-4da6-bc84-19d4797774fc",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "rejected",
+        "reason": "approval_already_used"
+       },
+       "call": {
+        "state": "pending",
+        "reason": "awaiting_authorised_approver",
+        "hold": "H1"
+       }
+      },
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H2"
+       },
+       "tokens": [
+        "T2"
+       ],
+       "result": "55258f3f-d5fa-4da6-bc84-19d4797774fc"
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "pending",
+       "reason": "awaiting_authorised_approver"
+      },
+      "evidence": {
+       "reason": "approval_already_used",
+       "result": "rejected"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R1-0",
+    "outcome": "once",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "db984b6a-e46b-4cc1-856b-9a0716b91c70",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "db984b6a-e46b-4cc1-856b-9a0716b91c70"
+     },
+     {
+      "evidence": {
+       "result": "rejected",
+       "reason": "approval_already_used"
+      },
+      "call": {
+       "state": "pending",
+       "reason": "awaiting_authorised_approver",
+       "hold": "H2"
+      }
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "db984b6a-e46b-4cc1-856b-9a0716b91c70",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    }
+   },
+   "expectedForced": "once",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R2",
+   "counts": {
+    "same receipt": 200
+   },
+   "samples": {
+    "same receipt": {
+     "run": "unlocked-clock-R2-1",
+     "outcome": "same receipt",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "dd99f64c-dd41-419a-afc4-d569d7b5791a",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "dd99f64c-dd41-419a-afc4-d569d7b5791a"
+      },
+      {
+       "call": {
+        "hold": "H1",
+        "state": "executed"
+       },
+       "result": "dd99f64c-dd41-419a-afc4-d569d7b5791a",
+       "tokens": [
+        "T1"
+       ],
+       "evidence": {
+        "result": "accepted"
+       }
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "dd99f64c-dd41-419a-afc4-d569d7b5791a",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R2-0",
+    "outcome": "same receipt",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "c26abf33-1596-43d4-ab88-f31d09606331",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "c26abf33-1596-43d4-ab88-f31d09606331"
+     },
+     {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "c26abf33-1596-43d4-ab88-f31d09606331",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "c26abf33-1596-43d4-ab88-f31d09606331",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    }
+   },
+   "expectedForced": "same receipt",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R3",
+   "counts": {
+    "withheld": 200
+   },
+   "samples": {
+    "withheld": {
+     "run": "unlocked-clock-R3-1",
+     "outcome": "withheld",
+     "payments": [],
+     "responses": [
+      {
+       "evidence": {
+        "result": "rejected",
+        "reason": "authority_revoked_before_dispatch"
+       },
+       "call": {
+        "state": "pending",
+        "reason": "awaiting_authorised_approver",
+        "hold": "H1"
+       }
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "pending",
+       "reason": "awaiting_authorised_approver"
+      },
+      "evidence": {
+       "reason": "authority_revoked_before_dispatch",
+       "result": "rejected"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R3-0",
+    "outcome": "withheld",
+    "payments": [],
+    "responses": [
+     {
+      "evidence": {
+       "result": "rejected",
+       "reason": "authority_revoked_before_dispatch"
+      },
+      "call": {
+       "state": "pending",
+       "reason": "awaiting_authorised_approver",
+       "hold": "H1"
+      }
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": false
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "pending",
+      "reason": "awaiting_authorised_approver"
+     },
+     "evidence": {
+      "reason": "authority_revoked_before_dispatch",
+      "result": "rejected"
+     }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
+    }
+   },
+   "forcedLast": {
+    "run": "unlocked-clock-R3-late",
+    "outcome": "paid first",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "245c62af-1935-418f-a9c8-b6b94e5fe4d8",
+      "checked": "10:10",
+      "observed": "10:11",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "245c62af-1935-418f-a9c8-b6b94e5fe4d8"
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": true
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "245c62af-1935-418f-a9c8-b6b94e5fe4d8",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": true
+    }
+   },
+   "expectedForced": "withheld",
+   "expectedForcedLast": "paid first",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R4",
+   "counts": {
+    "withheld": 200
+   },
+   "samples": {
+    "withheld": {
+     "run": "unlocked-clock-R4-1",
+     "outcome": "withheld",
+     "payments": [],
+     "responses": [
+      {
+       "evidence": {
+        "result": "rejected",
+        "reason": "decision_ended"
+       },
+       "call": {
+        "state": "pending",
+        "reason": "awaiting_authorised_approver",
+        "hold": "H1"
+       }
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "pending",
+       "reason": "awaiting_authorised_approver"
+      },
+      "evidence": {
+       "reason": "decision_ended",
+       "result": "rejected"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R4-0",
+    "outcome": "withheld",
+    "payments": [],
+    "responses": [
+     {
+      "evidence": {
+       "result": "rejected",
+       "reason": "decision_ended"
+      },
+      "call": {
+       "state": "pending",
+       "reason": "awaiting_authorised_approver",
+       "hold": "H1"
+      }
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": false
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "pending",
+      "reason": "awaiting_authorised_approver"
+     },
+     "evidence": {
+      "reason": "decision_ended",
+      "result": "rejected"
+     }
+    },
+    "extra": {
+     "released": "10:15",
+     "waited": false
+    }
+   },
+   "forcedLast": {
+    "run": "unlocked-clock-R4-late",
+    "outcome": "withheld",
+    "payments": [],
+    "responses": [
+     {
+      "evidence": {
+       "result": "rejected",
+       "reason": "decision_ended"
+      },
+      "call": {
+       "state": "pending",
+       "reason": "awaiting_authorised_approver",
+       "hold": "H1"
+      }
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": false
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "pending",
+      "reason": "awaiting_authorised_approver"
+     },
+     "evidence": {
+      "reason": "decision_ended",
+      "result": "rejected"
+     }
+    },
+    "extra": {
+     "released": "10:15",
+     "waited": false
+    }
+   },
+   "expectedForced": "withheld",
+   "expectedForcedLast": "withheld",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R5",
+   "counts": {
+    "withheld": 200
+   },
+   "samples": {
+    "withheld": {
+     "run": "unlocked-clock-R5-1",
+     "outcome": "withheld",
+     "payments": [],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "pending",
+        "reason": "awaiting_second_signatory",
+        "hold": "H1"
+       }
+      },
+      {
+       "paidBefore": false,
+       "paidAfter": false
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "pending",
+       "reason": "awaiting_second_signatory"
+      },
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R5-0",
+    "outcome": "withheld",
+    "payments": [],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "pending",
+       "reason": "awaiting_second_signatory",
+       "hold": "H1"
+      }
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": false
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "pending",
+      "reason": "awaiting_second_signatory"
+     },
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": false
+    }
+   },
+   "forcedLast": {
+    "run": "unlocked-clock-R5-late",
+    "outcome": "paid first",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T2",
+      "result": "ea9dcb13-c5d8-48a8-a493-0adbbca3edcb",
+      "checked": "10:10",
+      "observed": "10:11",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T2",
+       "T1"
+      ],
+      "result": "ea9dcb13-c5d8-48a8-a493-0adbbca3edcb"
+     },
+     {
+      "paidBefore": false,
+      "paidAfter": true
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "ea9dcb13-c5d8-48a8-a493-0adbbca3edcb",
+     "tokens": [
+      "T2",
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:11",
+     "waited": true
+    }
+   },
+   "expectedForced": "withheld",
+   "expectedForcedLast": "paid first",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R6",
+   "counts": {
+    "cancelled": 194,
+    "execution won": 6
+   },
+   "samples": {
+    "cancelled": {
+     "run": "unlocked-clock-R6-1",
+     "outcome": "cancelled",
+     "payments": [],
+     "responses": [
+      {
+       "call": {
+        "hold": "H1",
+        "state": "ended",
+        "reason": "proposal_cancelled"
+       }
+      },
+      {
+       "call": {
+        "state": "ended",
+        "reason": "proposal_cancelled",
+        "hold": "H1"
+       }
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "ended",
+       "reason": "proposal_cancelled"
+      }
+     }
+    },
+    "execution won": {
+     "run": "unlocked-clock-R6-23",
+     "outcome": "execution won",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "679c0082-3c8b-4070-8ce3-5cb3a5fc5427",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "679c0082-3c8b-4070-8ce3-5cb3a5fc5427"
+      },
+      {
+       "call": {
+        "hold": "H1",
+        "state": "executed"
+       },
+       "result": "679c0082-3c8b-4070-8ce3-5cb3a5fc5427",
+       "tokens": [
+        "T1"
+       ],
+       "evidence": {
+        "result": "accepted"
+       }
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "679c0082-3c8b-4070-8ce3-5cb3a5fc5427",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R6-0",
+    "outcome": "cancelled",
+    "payments": [],
+    "responses": [
+     {
+      "call": {
+       "hold": "H1",
+       "state": "ended",
+       "reason": "proposal_cancelled"
+      }
+     },
+     {
+      "call": {
+       "state": "ended",
+       "reason": "proposal_cancelled",
+       "hold": "H1"
+      }
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "ended",
+      "reason": "proposal_cancelled"
+     }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": false
+    }
+   },
+   "forcedLast": {
+    "run": "unlocked-clock-R6-late",
+    "outcome": "execution won",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "494d40b6-e099-4866-aa53-8a96c2857663",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "494d40b6-e099-4866-aa53-8a96c2857663"
+     },
+     {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "494d40b6-e099-4866-aa53-8a96c2857663",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "494d40b6-e099-4866-aa53-8a96c2857663",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": {
+     "released": "10:10",
+     "waited": true
+    }
+   },
+   "expectedForced": "cancelled",
+   "expectedForcedLast": "execution won",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "control",
+   "counts": {
+    "both": 200
+   },
+   "samples": {
+    "both": {
+     "run": "unlocked-clock-control-1",
+     "outcome": "both",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "ac2834c7-d4e9-4ff1-b264-92175555953f",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      },
+      {
+       "hold": "H2",
+       "token": "T2",
+       "result": "888f236c-fdcd-4f49-bedc-6c97b5bae964",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "ac2834c7-d4e9-4ff1-b264-92175555953f"
+      },
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H2"
+       },
+       "tokens": [
+        "T2"
+       ],
+       "result": "888f236c-fdcd-4f49-bedc-6c97b5bae964"
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "ac2834c7-d4e9-4ff1-b264-92175555953f",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-control-0",
+    "outcome": "both",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "0f5c4945-e9d1-436b-948d-cae8d4abd3db",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     },
+     {
+      "hold": "H2",
+      "token": "T2",
+      "result": "0707ebfd-2824-41fd-8354-ed11d4764802",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "0f5c4945-e9d1-436b-948d-cae8d4abd3db"
+     },
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H2"
+      },
+      "tokens": [
+       "T2"
+      ],
+      "result": "0707ebfd-2824-41fd-8354-ed11d4764802"
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "0f5c4945-e9d1-436b-948d-cae8d4abd3db",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    }
+   },
+   "expectedForced": "both",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R9-resend",
+   "counts": {
+    "double": 200
+   },
+   "samples": {
+    "double": {
+     "run": "unlocked-clock-R9-resend-1",
+     "outcome": "double",
+     "payments": [],
+     "responses": [
+      {
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "94201cd4-027e-4b3e-bd05-a20e7c6edcb8"
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "94201cd4-027e-4b3e-bd05-a20e7c6edcb8",
+      "tokens": [
+       "T1"
+      ]
+     },
+     "extra": {
+      "audit": {
+       "receipts": [
+        "96a64dcb-9d07-4a9b-b9e7-f924305215de",
+        "94201cd4-027e-4b3e-bd05-a20e7c6edcb8"
+       ],
+       "lookups": 0,
+       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
+      },
+      "reservations": []
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R9-resend-0",
+    "outcome": "double",
+    "payments": [],
+    "responses": [
+     {
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "8c034da6-d1f2-40d4-9a88-5d3139362db8"
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "8c034da6-d1f2-40d4-9a88-5d3139362db8",
+     "tokens": [
+      "T1"
+     ]
+    },
+    "extra": {
+     "audit": {
+      "receipts": [
+       "3a48f8c7-32cd-4008-996c-ce3275e4cfa4",
+       "8c034da6-d1f2-40d4-9a88-5d3139362db8"
+      ],
+      "lookups": 0,
+      "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
+     },
+     "reservations": []
+    }
+   },
+   "expectedForced": "double",
+   "violations": 200,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R9-reserve",
+   "counts": {
+    "reconciled": 200
+   },
+   "samples": {
+    "reconciled": {
+     "run": "unlocked-clock-R9-reserve-2",
+     "outcome": "reconciled",
+     "payments": [],
+     "responses": [
+      {
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "1226a371-83e6-4c65-bd0a-c39504691dbf"
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "1226a371-83e6-4c65-bd0a-c39504691dbf",
+      "tokens": [
+       "T1"
+      ]
+     },
+     "extra": {
+      "audit": {
+       "receipts": [
+        "1226a371-83e6-4c65-bd0a-c39504691dbf"
+       ],
+       "lookups": 1,
+       "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
+      },
+      "reservations": [
+       {
+        "receipt": "1226a371-83e6-4c65-bd0a-c39504691dbf"
+       }
+      ]
+     }
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R9-reserve-0",
+    "outcome": "reconciled",
+    "payments": [],
+    "responses": [
+     {
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "b7134ccd-c9b8-45f7-bd1f-472ad2247f53"
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "b7134ccd-c9b8-45f7-bd1f-472ad2247f53",
+     "tokens": [
+      "T1"
+     ]
+    },
+    "extra": {
+     "audit": {
+      "receipts": [
+       "b7134ccd-c9b8-45f7-bd1f-472ad2247f53"
+      ],
+      "lookups": 1,
+      "hash": "6c49d3a52ac8d6ff0d8f8ea3ca18699cbda5001180b89b77b9900abbb9637680"
+     },
+     "reservations": [
+      {
+       "receipt": "b7134ccd-c9b8-45f7-bd1f-472ad2247f53"
       }
      ]
     }
@@ -5375,7 +6634,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "161ee9d2-a57d-429e-b6f5-760337a75aa1",
+       "result": "3c8df224-bcf7-4b09-bb9a-b50fa6e46f97",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5387,7 +6646,7 @@
         "hold": "H1",
         "state": "executed"
        },
-       "result": "161ee9d2-a57d-429e-b6f5-760337a75aa1",
+       "result": "3c8df224-bcf7-4b09-bb9a-b50fa6e46f97",
        "tokens": [
         "T1"
        ],
@@ -5401,7 +6660,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "161ee9d2-a57d-429e-b6f5-760337a75aa1",
+      "result": "3c8df224-bcf7-4b09-bb9a-b50fa6e46f97",
       "tokens": [
        "T1"
       ],
@@ -5413,7 +6672,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "161ee9d2-a57d-429e-b6f5-760337a75aa1",
+       "result": "3c8df224-bcf7-4b09-bb9a-b50fa6e46f97",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5428,7 +6687,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "dd0ba31f-af84-4766-93dc-a6d22da80e45",
+      "result": "63f67a64-ca3c-4a94-a0c5-398a995742a0",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5440,7 +6699,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "dd0ba31f-af84-4766-93dc-a6d22da80e45",
+      "result": "63f67a64-ca3c-4a94-a0c5-398a995742a0",
       "tokens": [
        "T1"
       ],
@@ -5454,7 +6713,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "dd0ba31f-af84-4766-93dc-a6d22da80e45",
+     "result": "63f67a64-ca3c-4a94-a0c5-398a995742a0",
      "tokens": [
       "T1"
      ],
@@ -5466,7 +6725,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "dd0ba31f-af84-4766-93dc-a6d22da80e45",
+      "result": "63f67a64-ca3c-4a94-a0c5-398a995742a0",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5491,7 +6750,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "08808cb5-47f0-4e77-955d-adabc38fb1fa",
+       "result": "d165ebb3-c216-40a5-9dac-d143b4629ee0",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5503,7 +6762,7 @@
         "hold": "H1",
         "state": "executed"
        },
-       "result": "08808cb5-47f0-4e77-955d-adabc38fb1fa",
+       "result": "d165ebb3-c216-40a5-9dac-d143b4629ee0",
        "tokens": [
         "T1"
        ],
@@ -5517,7 +6776,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "08808cb5-47f0-4e77-955d-adabc38fb1fa",
+      "result": "d165ebb3-c216-40a5-9dac-d143b4629ee0",
       "tokens": [
        "T1"
       ],
@@ -5529,7 +6788,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "08808cb5-47f0-4e77-955d-adabc38fb1fa",
+       "result": "d165ebb3-c216-40a5-9dac-d143b4629ee0",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5544,7 +6803,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "9b924417-0f62-43af-a574-efac8ca1a4c4",
+      "result": "0130cb80-9217-461d-901a-bb395ee603d0",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5556,7 +6815,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "9b924417-0f62-43af-a574-efac8ca1a4c4",
+      "result": "0130cb80-9217-461d-901a-bb395ee603d0",
       "tokens": [
        "T1"
       ],
@@ -5570,7 +6829,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "9b924417-0f62-43af-a574-efac8ca1a4c4",
+     "result": "0130cb80-9217-461d-901a-bb395ee603d0",
      "tokens": [
       "T1"
      ],
@@ -5582,7 +6841,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "9b924417-0f62-43af-a574-efac8ca1a4c4",
+      "result": "0130cb80-9217-461d-901a-bb395ee603d0",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5607,7 +6866,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "5c18a7db-1b75-4051-a894-c96168b6db57",
+       "result": "917d3199-f23f-4206-8632-fdbe98e19a88",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5619,7 +6878,7 @@
         "hold": "H1",
         "state": "executed"
        },
-       "result": "5c18a7db-1b75-4051-a894-c96168b6db57",
+       "result": "917d3199-f23f-4206-8632-fdbe98e19a88",
        "tokens": [
         "T1"
        ],
@@ -5633,7 +6892,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "5c18a7db-1b75-4051-a894-c96168b6db57",
+      "result": "917d3199-f23f-4206-8632-fdbe98e19a88",
       "tokens": [
        "T1"
       ],
@@ -5645,7 +6904,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "5c18a7db-1b75-4051-a894-c96168b6db57",
+       "result": "917d3199-f23f-4206-8632-fdbe98e19a88",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5660,7 +6919,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "da6c6f8e-f741-4824-847f-3ca48b760c25",
+      "result": "8e911b24-4361-41c4-800e-eb3e0008a9bd",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5672,7 +6931,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "da6c6f8e-f741-4824-847f-3ca48b760c25",
+      "result": "8e911b24-4361-41c4-800e-eb3e0008a9bd",
       "tokens": [
        "T1"
       ],
@@ -5686,7 +6945,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "da6c6f8e-f741-4824-847f-3ca48b760c25",
+     "result": "8e911b24-4361-41c4-800e-eb3e0008a9bd",
      "tokens": [
       "T1"
      ],
@@ -5698,7 +6957,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "da6c6f8e-f741-4824-847f-3ca48b760c25",
+      "result": "8e911b24-4361-41c4-800e-eb3e0008a9bd",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5723,7 +6982,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "724147e2-8d15-4104-9cd9-e17422f568b7",
+       "result": "1b3abf47-b9c1-437a-a300-81b942480a86",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5735,7 +6994,7 @@
         "hold": "H1",
         "state": "executed"
        },
-       "result": "724147e2-8d15-4104-9cd9-e17422f568b7",
+       "result": "1b3abf47-b9c1-437a-a300-81b942480a86",
        "tokens": [
         "T1"
        ],
@@ -5749,7 +7008,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "724147e2-8d15-4104-9cd9-e17422f568b7",
+      "result": "1b3abf47-b9c1-437a-a300-81b942480a86",
       "tokens": [
        "T1"
       ],
@@ -5761,7 +7020,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "724147e2-8d15-4104-9cd9-e17422f568b7",
+       "result": "1b3abf47-b9c1-437a-a300-81b942480a86",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5776,7 +7035,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "76742e09-2dee-460c-a05d-f59d82a19a07",
+      "result": "d2d11171-8ec4-4890-96bd-2293f8630b19",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5788,7 +7047,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "76742e09-2dee-460c-a05d-f59d82a19a07",
+      "result": "d2d11171-8ec4-4890-96bd-2293f8630b19",
       "tokens": [
        "T1"
       ],
@@ -5802,7 +7061,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "76742e09-2dee-460c-a05d-f59d82a19a07",
+     "result": "d2d11171-8ec4-4890-96bd-2293f8630b19",
      "tokens": [
       "T1"
      ],
@@ -5814,7 +7073,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "76742e09-2dee-460c-a05d-f59d82a19a07",
+      "result": "d2d11171-8ec4-4890-96bd-2293f8630b19",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5839,7 +7098,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "3f682caa-0810-496a-a70f-cbe72ea90b99",
+       "result": "d2d13dd0-6908-400c-88ec-762179936fbb",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5851,7 +7110,7 @@
         "hold": "H1",
         "state": "executed"
        },
-       "result": "3f682caa-0810-496a-a70f-cbe72ea90b99",
+       "result": "d2d13dd0-6908-400c-88ec-762179936fbb",
        "tokens": [
         "T1"
        ],
@@ -5865,7 +7124,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "3f682caa-0810-496a-a70f-cbe72ea90b99",
+      "result": "d2d13dd0-6908-400c-88ec-762179936fbb",
       "tokens": [
        "T1"
       ],
@@ -5877,7 +7136,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "3f682caa-0810-496a-a70f-cbe72ea90b99",
+       "result": "d2d13dd0-6908-400c-88ec-762179936fbb",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5892,7 +7151,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "369b05a6-a06b-4756-83d4-0d57009e3c7b",
+      "result": "c2869842-8ef9-45e0-a17a-924e688c8d66",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5904,7 +7163,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "369b05a6-a06b-4756-83d4-0d57009e3c7b",
+      "result": "c2869842-8ef9-45e0-a17a-924e688c8d66",
       "tokens": [
        "T1"
       ],
@@ -5918,7 +7177,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "369b05a6-a06b-4756-83d4-0d57009e3c7b",
+     "result": "c2869842-8ef9-45e0-a17a-924e688c8d66",
      "tokens": [
       "T1"
      ],
@@ -5930,7 +7189,123 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "369b05a6-a06b-4756-83d4-0d57009e3c7b",
+      "result": "c2869842-8ef9-45e0-a17a-924e688c8d66",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ]
+   },
+   "expectedForced": "recovered",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R7",
+   "counts": {
+    "recovered": 200
+   },
+   "samples": {
+    "recovered": {
+     "run": "unlocked-clock-R7-1",
+     "outcome": "recovered",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "cf669ddf-e3a4-47f7-aa11-cb93a3da68c1",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "call": {
+        "hold": "H1",
+        "state": "executed"
+       },
+       "result": "cf669ddf-e3a4-47f7-aa11-cb93a3da68c1",
+       "tokens": [
+        "T1"
+       ],
+       "evidence": {
+        "result": "accepted"
+       }
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "cf669ddf-e3a4-47f7-aa11-cb93a3da68c1",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     },
+     "extra": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "cf669ddf-e3a4-47f7-aa11-cb93a3da68c1",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ]
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R7-0",
+    "outcome": "recovered",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "fec35e54-d7b1-45ed-a29d-ae9adbf2a238",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "fec35e54-d7b1-45ed-a29d-ae9adbf2a238",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "fec35e54-d7b1-45ed-a29d-ae9adbf2a238",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "fec35e54-d7b1-45ed-a29d-ae9adbf2a238",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -5955,7 +7330,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "3fbd2685-1152-40b6-8cf1-147c12326e83",
+       "result": "428b49db-037b-4f8e-b88f-fa175d026685",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -5973,7 +7348,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "3fbd2685-1152-40b6-8cf1-147c12326e83"
+       "result": "428b49db-037b-4f8e-b88f-fa175d026685"
       }
      ],
      "final": {
@@ -5981,7 +7356,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "3fbd2685-1152-40b6-8cf1-147c12326e83",
+      "result": "428b49db-037b-4f8e-b88f-fa175d026685",
       "tokens": [
        "T1"
       ],
@@ -5999,7 +7374,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "98226062-8a19-4ef1-9d70-8aabe7d0fdc6",
+      "result": "f3809b95-e774-44f7-96e0-ec5daef85dfc",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -6017,7 +7392,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "98226062-8a19-4ef1-9d70-8aabe7d0fdc6"
+      "result": "f3809b95-e774-44f7-96e0-ec5daef85dfc"
      }
     ],
     "final": {
@@ -6025,7 +7400,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "98226062-8a19-4ef1-9d70-8aabe7d0fdc6",
+     "result": "f3809b95-e774-44f7-96e0-ec5daef85dfc",
      "tokens": [
       "T1"
      ],
@@ -6053,7 +7428,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "f5f51993-1f08-48d4-8641-f637ed6f7f7e",
+       "result": "0baa27d3-f163-46a1-a28f-2d3897a8e51c",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -6071,7 +7446,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "f5f51993-1f08-48d4-8641-f637ed6f7f7e"
+       "result": "0baa27d3-f163-46a1-a28f-2d3897a8e51c"
       }
      ],
      "final": {
@@ -6079,7 +7454,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "f5f51993-1f08-48d4-8641-f637ed6f7f7e",
+      "result": "0baa27d3-f163-46a1-a28f-2d3897a8e51c",
       "tokens": [
        "T1"
       ],
@@ -6097,7 +7472,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "c809f743-222d-4b03-8812-d7e5e75732b9",
+      "result": "590638f4-d000-4d15-ac59-e45a0166314e",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -6115,7 +7490,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "c809f743-222d-4b03-8812-d7e5e75732b9"
+      "result": "590638f4-d000-4d15-ac59-e45a0166314e"
      }
     ],
     "final": {
@@ -6123,7 +7498,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "c809f743-222d-4b03-8812-d7e5e75732b9",
+     "result": "590638f4-d000-4d15-ac59-e45a0166314e",
      "tokens": [
       "T1"
      ],
@@ -6151,7 +7526,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "2da54731-9244-4c52-8ec6-f5ed65916210",
+       "result": "630c36e5-a11a-4708-9abe-f541f3db5001",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -6169,7 +7544,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "2da54731-9244-4c52-8ec6-f5ed65916210"
+       "result": "630c36e5-a11a-4708-9abe-f541f3db5001"
       }
      ],
      "final": {
@@ -6177,7 +7552,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "2da54731-9244-4c52-8ec6-f5ed65916210",
+      "result": "630c36e5-a11a-4708-9abe-f541f3db5001",
       "tokens": [
        "T1"
       ],
@@ -6195,7 +7570,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "24d2226a-a46c-4af8-9e27-42f7642abd8d",
+      "result": "94760620-78e3-4526-a1fb-de12480b3664",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -6213,7 +7588,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "24d2226a-a46c-4af8-9e27-42f7642abd8d"
+      "result": "94760620-78e3-4526-a1fb-de12480b3664"
      }
     ],
     "final": {
@@ -6221,7 +7596,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "24d2226a-a46c-4af8-9e27-42f7642abd8d",
+     "result": "94760620-78e3-4526-a1fb-de12480b3664",
      "tokens": [
       "T1"
      ],
@@ -6249,7 +7624,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "a0c58fa7-5025-492f-ac32-67ea76672164",
+       "result": "f65f95c7-54b6-4f41-851b-38b206f63c30",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -6267,7 +7642,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "a0c58fa7-5025-492f-ac32-67ea76672164"
+       "result": "f65f95c7-54b6-4f41-851b-38b206f63c30"
       }
      ],
      "final": {
@@ -6275,7 +7650,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "a0c58fa7-5025-492f-ac32-67ea76672164",
+      "result": "f65f95c7-54b6-4f41-851b-38b206f63c30",
       "tokens": [
        "T1"
       ],
@@ -6293,7 +7668,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "d50342b3-7f7e-4c1a-b585-51af2c0fb798",
+      "result": "4230f87e-f888-4e67-989a-4c0a2fd21908",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -6311,7 +7686,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "d50342b3-7f7e-4c1a-b585-51af2c0fb798"
+      "result": "4230f87e-f888-4e67-989a-4c0a2fd21908"
      }
     ],
     "final": {
@@ -6319,7 +7694,105 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "d50342b3-7f7e-4c1a-b585-51af2c0fb798",
+     "result": "4230f87e-f888-4e67-989a-4c0a2fd21908",
+     "tokens": [
+      "T1"
+     ],
+     "evidence": {
+      "result": "accepted"
+     }
+    },
+    "extra": []
+   },
+   "expectedForced": "recovered",
+   "violations": 0,
+   "ok": true
+  },
+  {
+   "mode": "unlocked-clock",
+   "id": "R8",
+   "counts": {
+    "recovered": 200
+   },
+   "samples": {
+    "recovered": {
+     "run": "unlocked-clock-R8-1",
+     "outcome": "recovered",
+     "payments": [
+      {
+       "hold": "H1",
+       "token": "T1",
+       "result": "a7a7a699-5fcf-43f4-83d8-ba06fa3d8fc1",
+       "checked": "10:10",
+       "observed": "10:10",
+       "issued": "10:10"
+      }
+     ],
+     "responses": [
+      {
+       "evidence": {
+        "result": "accepted"
+       },
+       "call": {
+        "state": "executed",
+        "hold": "H1"
+       },
+       "tokens": [
+        "T1"
+       ],
+       "result": "a7a7a699-5fcf-43f4-83d8-ba06fa3d8fc1"
+      }
+     ],
+     "final": {
+      "call": {
+       "hold": "H1",
+       "state": "executed"
+      },
+      "result": "a7a7a699-5fcf-43f4-83d8-ba06fa3d8fc1",
+      "tokens": [
+       "T1"
+      ],
+      "evidence": {
+       "result": "accepted"
+      }
+     },
+     "extra": []
+    }
+   },
+   "forced": {
+    "run": "unlocked-clock-R8-0",
+    "outcome": "recovered",
+    "payments": [
+     {
+      "hold": "H1",
+      "token": "T1",
+      "result": "7b89b7b2-3162-4706-9cf2-5837551e8f27",
+      "checked": "10:10",
+      "observed": "10:10",
+      "issued": "10:10"
+     }
+    ],
+    "responses": [
+     {
+      "evidence": {
+       "result": "accepted"
+      },
+      "call": {
+       "state": "executed",
+       "hold": "H1"
+      },
+      "tokens": [
+       "T1"
+      ],
+      "result": "7b89b7b2-3162-4706-9cf2-5837551e8f27"
+     }
+    ],
+    "final": {
+     "call": {
+      "hold": "H1",
+      "state": "executed"
+     },
+     "result": "7b89b7b2-3162-4706-9cf2-5837551e8f27",
      "tokens": [
       "T1"
      ],
@@ -6347,7 +7820,7 @@
       {
        "hold": "H1",
        "token": "T1",
-       "result": "5f841e7a-90c5-4d54-9998-7d503e472d09",
+       "result": "aa52d609-344e-4c69-95a5-7b17c1ce17dc",
        "checked": "10:10",
        "observed": "10:10",
        "issued": "10:10"
@@ -6365,7 +7838,7 @@
        "tokens": [
         "T1"
        ],
-       "result": "5f841e7a-90c5-4d54-9998-7d503e472d09"
+       "result": "aa52d609-344e-4c69-95a5-7b17c1ce17dc"
       }
      ],
      "final": {
@@ -6373,7 +7846,7 @@
        "hold": "H1",
        "state": "executed"
       },
-      "result": "5f841e7a-90c5-4d54-9998-7d503e472d09",
+      "result": "aa52d609-344e-4c69-95a5-7b17c1ce17dc",
       "tokens": [
        "T1"
       ],
@@ -6391,7 +7864,7 @@
      {
       "hold": "H1",
       "token": "T1",
-      "result": "9f4c2d30-9ca9-4d93-9a02-561a9a18ed24",
+      "result": "995572ec-dba7-4764-9d87-dbc3f6c8b156",
       "checked": "10:10",
       "observed": "10:10",
       "issued": "10:10"
@@ -6409,7 +7882,7 @@
       "tokens": [
        "T1"
       ],
-      "result": "9f4c2d30-9ca9-4d93-9a02-561a9a18ed24"
+      "result": "995572ec-dba7-4764-9d87-dbc3f6c8b156"
      }
     ],
     "final": {
@@ -6417,7 +7890,7 @@
       "hold": "H1",
       "state": "executed"
      },
-     "result": "9f4c2d30-9ca9-4d93-9a02-561a9a18ed24",
+     "result": "995572ec-dba7-4764-9d87-dbc3f6c8b156",
      "tokens": [
       "T1"
      ],

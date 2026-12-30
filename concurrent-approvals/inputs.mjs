@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises'
 
 export const pin = 'c4235383a4b62737ffa0f0f97c9aaf9c337f95ad2dddcfd7993b9245311d33a0'
 export const faults = ['sub-only', 'ignore-age', 'trust-agent', 'last-only', 'token-only', 'ignore-end']
-export { modes } from './bank/service.mjs'
+export { modes, rereads } from './bank/service.mjs'
 
 export function parse(raw) {
   const text = raw.replaceAll('\r\n', '\n')

@@ -3,16 +3,18 @@ import { once } from 'node:events'
 import { randomInt } from 'node:crypto'
 import { setTimeout as delay } from 'node:timers/promises'
 import assert from 'node:assert/strict'
-import { client, modes } from './inputs.mjs'
+import { client, modes, rereads } from './inputs.mjs'
 import { post } from './bank/http.mjs'
 
 const trials = 200
+const intervened = ['R3', 'R4', 'R5', 'R6']
 const ids = ['R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'control', 'R9-resend', 'R9-reserve']
 
-// Hold the exclusive key until every preliminary reader is queued for a shared lock.
-async function force(db, calls, intervene) {
+// Hold the exclusive key until every payment is queued for a shared lock. Then let the other
+// request finish, or wait for a lock the payment has, and note the bank's clock before release.
+async function force(db, run, calls, intervene) {
   const key = randomInt(1, 2 ** 31)
-  let blocked, event
+  let blocked, event, done, extra
   await db.begin(async tx => {
     await tx`select pg_advisory_xact_lock(${key}::bigint)`
     blocked = Promise.all(calls.map(f => f(key)))
@@ -26,11 +28,22 @@ async function force(db, calls, intervene) {
       if (Date.now() >= deadline) throw Error('Advisory barrier not reached')
       await delay(2)
     }
-    event = await intervene?.()
+    if (!intervene) return
+    event = intervene().finally(() => { done = true })
+    event.catch(() => {})
+    for (;;) {
+      const [row] = await tx`select count(*)::int n from pg_stat_activity
+        where datname=current_database() and wait_event_type='Lock' and wait_event<>'advisory'`
+      if (done || row.n) break
+      if (Date.now() >= deadline) throw Error('The other request neither finished nor waited')
+      await delay(2)
+    }
+    const [{ instant }] = await tx`select instant from clock where run=${run}`
+    extra = { released: instant, waited: !done }
   })
-  const results = await blocked
-  if (intervene) results.push(event)
-  return results
+  const responses = await blocked
+  if (intervene) responses.push(await event)
+  return { responses, extra }
 }
 
 function start(config) {
@@ -58,8 +71,10 @@ export function classify(id, payments, responses, final, extra) {
         return expected && final.call.state === 'pending' ? 'withheld' : 'invalid'
       }
       if (n !== 1) return 'invalid'
-      if (!b.paidAfter || (id === 'R4' ? payments[0].observed >= '10:15' : payments[0].issued >= '10:11'))
-        return 'paid after event'
+      // The payment's time is the reading stored with it, or the clock at release if that is later.
+      if (id === 'R4' ? [payments[0].observed, extra?.released].some(t => t >= '10:15')
+        : !b.paidAfter || payments[0].issued >= '10:11') return 'paid after event'
+      if (extra?.waited) return 'paid first'
       return b.paidBefore ? 'paid before event' : 'overlap unresolved'
     case 'R6':
       if (!n && b.call.reason === 'proposal_cancelled' && final.call.reason === 'proposal_cancelled') return 'cancelled'
@@ -82,9 +97,9 @@ export function classify(id, payments, responses, final, extra) {
   }
 }
 
-async function trial(ctx, mode, id, i, lane) {
+async function trial(ctx, mode, id, i, lane, late) {
   const { data, observer: db, server, status, seal, config } = ctx
-  const run = [mode, id, i].join('-')
+  const run = [mode, id, late ? 'late' : i].join('-')
   const { open, issue } = client(data.common, id === 'R5' ? data.case_6 : data.case_2, run, seal)
   const send = body => post(server.url, { run, mode, hold: 'H1', time: '10:10', ...body })
   const ledger = () => db`select hold,token,result,checked,observed,issued from ledger where run=${run}`
@@ -97,9 +112,9 @@ async function trial(ctx, mode, id, i, lane) {
     approval_time: '10:10', decision_end: id === 'R4' ? '10:15' : '11:00' }, hold)
   const proof = token('bob', 'D1')
   let action = { op: 'present', path, proof }
-  const calls = [], submit = body => gate => send({ ...body, gate })
+  const calls = [], submit = body => gate => send({ ...body, gate, late })
   let intervene, responses, extra
-  if (['R3','R4','R5','R6'].includes(id)) {
+  if (intervened.includes(id)) {
     const first = await send({ op: 'approve', proof, path, defer: true })
     assert.equal(first.evidence.result, 'accepted')
     assert.equal(first.call.state, 'pending')
@@ -122,7 +137,7 @@ async function trial(ctx, mode, id, i, lane) {
         e => e.cause?.code === 'UND_ERR_SOCKET' || e.cause?.code === 'ECONNRESET')
       assert.equal(await worker.exit, crash === 'after' ? 82 : 81)
     }
-    if (i === 0) await force(db, [fire])
+    if (i === 0) await force(db, run, [fire])
     else await fire()
     extra = Array.from(await ledger())
     lane.worker = start(config)
@@ -132,8 +147,8 @@ async function trial(ctx, mode, id, i, lane) {
     calls.push(submit(action))
     if (pair) calls.push(submit({ ...action, hold: 'H2', proof: token('bob', id === 'R1' ? 'D1' : 'D2', 'H2') }))
     if (id === 'R2') calls.push(submit(action))
-    responses = i === 0 ? await force(db, calls, intervene) :
-      await Promise.all([...calls.map(f => f()), ...(intervene ? [intervene()] : [])])
+    if (i === 0) ({ responses, extra } = await force(db, run, calls, intervene))
+    else responses = await Promise.all([...calls.map(f => f()), ...(intervene ? [intervene()] : [])])
     if (action.external) {
       const audit = await post(config.channelURL + '/audit', { run, decision: 'D1' })
       const reservations = Array.from(await db`select receipt from reservations where run=${run}`)
@@ -153,9 +168,10 @@ export async function races(ctx) {
     const counts = {}, samples = {}
     const report = { mode, id, counts, samples }
     reports.push(report)
-    const go = async i => {
-      const row = await trial(ctx, mode, id, i, lane)
-      if (!i) report.forced = row
+    const go = async (i, late) => {
+      const row = await trial(ctx, mode, id, i, lane, late)
+      if (late) report.forcedLast = row
+      else if (!i) report.forced = row
       else {
         counts[row.outcome] = (counts[row.outcome] ?? 0) + 1
         samples[row.outcome] ??= row
@@ -163,6 +179,7 @@ export async function races(ctx) {
     }
     if (lane) return (async () => { for (let i = 0; i <= trials; i++) await go(i) })()
     forced.push(() => go(0))
+    if (rereads(mode) && intervened.includes(id)) forced.push(() => go(0, true))
     for (let i = 1; i <= trials; i++) jobs.push(() => go(i))
   }
   for (const mode of modes) for (const id of ids) schedule(mode, id)
@@ -183,18 +200,22 @@ export async function races(ctx) {
   const settled = await Promise.allSettled([...runners, ...restarts])
   for (const r of settled) if (r.status === 'rejected') throw r.reason
   for (const r of reports) {
-    const event = r.mode === 'locked' ? 'withheld' : 'paid after event'
-    const single = ['guarded', 'serializable', 'locked'].includes(r.mode)
+    const event = rereads(r.mode) ? 'withheld' : 'paid after event'
+    const single = !['separate', 'one-transaction'].includes(r.mode)
     r.expectedForced = {
       R1: single ? 'once' : 'double', R2: 'same receipt', R3: event, R4: event, R5: event,
       R6: 'cancelled', R7: 'recovered', R8: 'recovered', control: 'both',
       'R9-resend': 'double', 'R9-reserve': 'reconciled'
     }[r.id]
+    // Held after the last check, the payment has the locks and the other request waits for them.
+    if (r.forcedLast) r.expectedForcedLast = r.id === 'R6' ? 'execution won' :
+      r.id === 'R4' && r.mode === 'unlocked-clock' ? 'withheld' : 'paid first'
     r.violations = (r.counts.double ?? 0) + (r.counts['paid after event'] ?? 0)
     r.ok = !r.counts.invalid && r.forced.outcome === r.expectedForced &&
+      r.forcedLast?.outcome === r.expectedForcedLast &&
       (!r.violations || ['double','paid after event'].includes(r.expectedForced)) &&
       Object.values(r.counts).reduce((a,b) => a+b, 0) === trials
-    console.log(r.mode, r.id, r.forced.outcome, r.counts)
+    console.log(r.mode, r.id, r.forced.outcome, r.forcedLast?.outcome ?? '', r.counts)
   }
   return { trials, ok: reports.every(r => r.ok), reports }
 }

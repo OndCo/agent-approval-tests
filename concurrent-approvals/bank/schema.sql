@@ -1,5 +1,8 @@
+create table clock (
+  run text primary key, instant text not null
+);
 create table feed (
-  run text primary key, instant text not null, status jsonb
+  run text primary key, status jsonb
 );
 create table holds (
   run text references feed, hold text, spec jsonb not null,
