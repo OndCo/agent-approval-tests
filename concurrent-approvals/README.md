@@ -20,7 +20,7 @@ It also happens without holding anything. We sent both requests together 200 tim
 
 The payment read the status before the revocation was recorded. "Payment first, revocation second" is an order the database accepts, even at its strictest setting, although the revocation was committed first. Nothing tells the bank that its answer is out of date.
 
-What worked was to lock the rows the decision depends on, read them again under the lock, and pay before letting go. In this bank those are the hold, its approvals, the decisions and the status list.
+What worked was to lock the rows the decision depends on, read them again under the lock, and pay before letting go. In this bank those are the hold, its approvals, the decisions, the status list and the clock: the deadline is locked and re-read with everything else, so an approval that expires is refused at the same point a revoked one is. A bank whose clock can't be locked would need to compare its reading again at the moment it pays.
 
 A lock can't cover a payment that leaves the bank. When the reply to an outside transfer was lost, sending it again paid twice in 200 of 200 runs. Reserving the decision first and looking the transfer up afterwards paid once in 200 of 200.
 
