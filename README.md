@@ -47,7 +47,7 @@ The codes are synthetic. They follow the EMV field layout that Pix codes use, wi
 
 ## An approval that changes while the money is moving
 
-[`concurrent-approvals`](concurrent-approvals/) is a separate test without OSuite. A small test bank, written in five ways, runs the payment examples of the OpenID AAuth group. All five pass. Four of them still pay when the approval is revoked between their check and the payment.
+[`concurrent-approvals`](concurrent-approvals/) is a separate test without OSuite. A small test bank, written in six ways, runs the payment examples of the OpenID AAuth group. All six pass. Four of them still pay when the approval is revoked between their check and the payment.
 
 ## Check the results
 
